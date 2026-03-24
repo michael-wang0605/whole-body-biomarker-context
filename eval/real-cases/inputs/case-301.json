@@ -1,0 +1,32 @@
+{
+  "id": "case-301",
+  "meta": {
+    "source": "open-dataset",
+    "dataset": "plotly/diabetes.csv",
+    "deidentified": true,
+    "note": "cross-dataset normalized mapping"
+  },
+  "symptoms": [
+    "none provided"
+  ],
+  "labs": [
+    {
+      "marker": "fasting_glucose",
+      "value": 0.668182,
+      "unit": "normalized_0_1",
+      "reference": {
+        "low": 0.2,
+        "high": 0.8
+      }
+    },
+    {
+      "marker": "fasting_insulin",
+      "value": 0.0,
+      "unit": "normalized_0_1",
+      "reference": {
+        "low": 0.2,
+        "high": 0.8
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "context_completeness": {
+    "provided_labs": 10,
+    "provided_symptoms": 1,
+    "has_lifestyle": false,
+    "has_medications": false,
+    "has_history": false
+  },
+  "system_observations": {
+    "metabolic": [
+      "fasting_insulin is low (0.127973)",
+      "triglycerides is low (0.065415)"
+    ],
+    "cardiovascular": [
+      "triglycerides is low (0.065415)"
+    ],
+    "liver_kidney": [
+      "ast is high (0.937354)",
+      "creatinine is high (0.974083)"
+    ],
+    "hematology_iron": [
+      "hemoglobin is low (0.043366)"
+    ]
+  },
+  "key_findings": [
+    {
+      "marker": "fasting_insulin",
+      "status": "low",
+      "value": 0.127973,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "triglycerides",
+      "status": "low",
+      "value": 0.065415,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "ast",
+      "status": "high",
+      "value": 0.937354,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hemoglobin",
+      "status": "low",
+      "value": 0.043366,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "creatinine",
+      "status": "high",
+      "value": 0.974083,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    }
+  ],
+  "hypotheses": [],
+  "recommended_tests": [],
+  "evidence_queries": [],
+  "safety": {
+    "urgent_clinical_review_recommended": false,
+    "matched_red_flags": [],
+    "note": "Educational decision-support only. Not a diagnosis."
+  }
+}

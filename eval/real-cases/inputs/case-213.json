@@ -1,0 +1,104 @@
+{
+  "id": "case-213",
+  "meta": {
+    "source": "online-public-dataset",
+    "dataset": "faizan1343/Blood-Disease-Prediction",
+    "deidentified": true,
+    "note": "normalized synthetic values"
+  },
+  "symptoms": [
+    "none provided"
+  ],
+  "labs": [
+    {
+      "marker": "fasting_insulin",
+      "value": 0.311218,
+      "unit": "normalized_0_1",
+      "reference": {
+        "low": 0.2,
+        "high": 0.8
+      }
+    },
+    {
+      "marker": "triglycerides",
+      "value": 0.464013,
+      "unit": "normalized_0_1",
+      "reference": {
+        "low": 0.2,
+        "high": 0.8
+      }
+    },
+    {
+      "marker": "hba1c",
+      "value": 0.650213,
+      "unit": "normalized_0_1",
+      "reference": {
+        "low": 0.2,
+        "high": 0.8
+      }
+    },
+    {
+      "marker": "ldl_c",
+      "value": 0.648518,
+      "unit": "normalized_0_1",
+      "reference": {
+        "low": 0.2,
+        "high": 0.8
+      }
+    },
+    {
+      "marker": "hdl_c",
+      "value": 0.39543,
+      "unit": "normalized_0_1",
+      "reference": {
+        "low": 0.2,
+        "high": 0.8
+      }
+    },
+    {
+      "marker": "alt",
+      "value": 0.375665,
+      "unit": "normalized_0_1",
+      "reference": {
+        "low": 0.2,
+        "high": 0.8
+      }
+    },
+    {
+      "marker": "ast",
+      "value": 0.921659,
+      "unit": "normalized_0_1",
+      "reference": {
+        "low": 0.2,
+        "high": 0.8
+      }
+    },
+    {
+      "marker": "hemoglobin",
+      "value": 0.842474,
+      "unit": "normalized_0_1",
+      "reference": {
+        "low": 0.2,
+        "high": 0.8
+      }
+    },
+    {
+      "marker": "creatinine",
+      "value": 0.703214,
+      "unit": "normalized_0_1",
+      "reference": {
+        "low": 0.2,
+        "high": 0.8
+      }
+    },
+    {
+      "marker": "hs_crp",
+      "value": 0.668985,
+      "unit": "normalized_0_1",
+      "reference": {
+        "low": 0.2,
+        "high": 0.8
+      }
+    }
+  ]
+}

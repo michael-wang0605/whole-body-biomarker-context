@@ -1,0 +1,59 @@
+{
+  "context_completeness": {
+    "provided_labs": 10,
+    "provided_symptoms": 1,
+    "has_lifestyle": false,
+    "has_medications": false,
+    "has_history": false
+  },
+  "system_observations": {
+    "metabolic": [
+      "triglycerides is low (0.027904)",
+      "hba1c is low (0.110708)",
+      "hdl_c is high (0.870623)"
+    ],
+    "cardiovascular": [
+      "triglycerides is low (0.027904)",
+      "ldl_c is high (0.969043)",
+      "hdl_c is high (0.870623)"
+    ]
+  },
+  "key_findings": [
+    {
+      "marker": "triglycerides",
+      "status": "low",
+      "value": 0.027904,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hba1c",
+      "status": "low",
+      "value": 0.110708,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "ldl_c",
+      "status": "high",
+      "value": 0.969043,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hdl_c",
+      "status": "high",
+      "value": 0.870623,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    }
+  ],
+  "hypotheses": [],
+  "recommended_tests": [],
+  "evidence_queries": [],
+  "safety": {
+    "urgent_clinical_review_recommended": false,
+    "matched_red_flags": [],
+    "note": "Educational decision-support only. Not a diagnosis."
+  }
+}

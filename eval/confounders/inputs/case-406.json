@@ -1,0 +1,28 @@
+{
+  "id": "case-406",
+  "symptoms": [
+    "fatigue"
+  ],
+  "lifestyle": {},
+  "history": {
+    "recent_illness": false
+  },
+  "labs": [
+    {
+      "marker": "ldl_c",
+      "value": 175,
+      "reference": {
+        "low": 0,
+        "high": 130
+      }
+    },
+    {
+      "marker": "apob",
+      "value": 118,
+      "reference": {
+        "low": 0,
+        "high": 90
+      }
+    }
+  ]
+}

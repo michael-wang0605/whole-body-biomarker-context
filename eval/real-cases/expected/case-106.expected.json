@@ -1,0 +1,12 @@
+{
+  "id": "case-106",
+  "required_findings": [
+    "hba1c:low",
+    "ldl_c:low",
+    "triglycerides:low"
+  ],
+  "required_tests_any_order": [],
+  "urgent_flag_expected": false,
+  "hypotheses_should_include": [],
+  "notes": "Auto-labeled from normalized public dataset for pipeline testing only"
+}

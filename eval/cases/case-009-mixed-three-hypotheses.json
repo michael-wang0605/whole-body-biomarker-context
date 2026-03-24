@@ -1,0 +1,109 @@
+{
+  "id": "case-009-mixed-three-hypotheses",
+  "input": {
+    "symptoms": [
+      "fatigue",
+      "brain fog"
+    ],
+    "labs": [
+      {
+        "marker": "fasting_insulin",
+        "value": 15,
+        "unit": "uIU/mL",
+        "reference": {
+          "low": 2,
+          "high": 12
+        }
+      },
+      {
+        "marker": "triglycerides",
+        "value": 170,
+        "unit": "mg/dL",
+        "reference": {
+          "low": 0,
+          "high": 150
+        }
+      },
+      {
+        "marker": "hdl_c",
+        "value": 35,
+        "unit": "mg/dL",
+        "reference": {
+          "low": 40,
+          "high": 100
+        }
+      },
+      {
+        "marker": "hba1c",
+        "value": 5.8,
+        "unit": "%",
+        "reference": {
+          "low": 4.0,
+          "high": 5.6
+        }
+      },
+      {
+        "marker": "ldl_c",
+        "value": 160,
+        "unit": "mg/dL",
+        "reference": {
+          "low": 0,
+          "high": 130
+        }
+      },
+      {
+        "marker": "apob",
+        "value": 110,
+        "unit": "mg/dL",
+        "reference": {
+          "low": 0,
+          "high": 90
+        }
+      },
+      {
+        "marker": "tsh",
+        "value": 5.3,
+        "unit": "uIU/mL",
+        "reference": {
+          "low": 0.4,
+          "high": 4.5
+        }
+      },
+      {
+        "marker": "free_t4",
+        "value": 0.75,
+        "unit": "ng/dL",
+        "reference": {
+          "low": 0.8,
+          "high": 1.8
+        }
+      }
+    ]
+  },
+  "expected": {
+    "required_findings": [
+      "fasting_insulin:high",
+      "triglycerides:high",
+      "hdl_c:low",
+      "hba1c:high",
+      "ldl_c:high",
+      "apob:high",
+      "tsh:high",
+      "free_t4:low"
+    ],
+    "required_tests_any_order": [
+      "fasting_glucose",
+      "hba1c",
+      "apob",
+      "tsh",
+      "free_t4",
+      "free_t3"
+    ],
+    "urgent_flag_expected": false,
+    "hypotheses_should_include": [
+      "Possible insulin resistance phenotype",
+      "Possible atherogenic lipid burden",
+      "Possible thyroid-axis contribution"
+    ]
+  }
+}

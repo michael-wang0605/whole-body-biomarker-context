@@ -1,0 +1,47 @@
+{
+  "id": "case-424",
+  "symptoms": [
+    "fatigue"
+  ],
+  "lifestyle": {
+    "recent_illness": true,
+    "fever": true
+  },
+  "history": {
+    "recent_illness": true
+  },
+  "labs": [
+    {
+      "marker": "total_testosterone",
+      "value": 255,
+      "reference": {
+        "low": 300,
+        "high": 1000
+      }
+    },
+    {
+      "marker": "free_testosterone",
+      "value": 6.2,
+      "reference": {
+        "low": 9,
+        "high": 30
+      }
+    },
+    {
+      "marker": "lh",
+      "value": 1.3,
+      "reference": {
+        "low": 1.8,
+        "high": 8.6
+      }
+    },
+    {
+      "marker": "fsh",
+      "value": 1.2,
+      "reference": {
+        "low": 1.5,
+        "high": 12.4
+      }
+    }
+  ]
+}

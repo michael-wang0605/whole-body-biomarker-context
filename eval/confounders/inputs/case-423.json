@@ -1,0 +1,48 @@
+{
+  "id": "case-423",
+  "symptoms": [
+    "fatigue"
+  ],
+  "lifestyle": {
+    "sleep_hours": 7,
+    "training_load": "very high",
+    "draw_timing": "<24h after hard training"
+  },
+  "history": {
+    "recent_illness": false
+  },
+  "labs": [
+    {
+      "marker": "total_testosterone",
+      "value": 255,
+      "reference": {
+        "low": 300,
+        "high": 1000
+      }
+    },
+    {
+      "marker": "free_testosterone",
+      "value": 6.2,
+      "reference": {
+        "low": 9,
+        "high": 30
+      }
+    },
+    {
+      "marker": "lh",
+      "value": 1.3,
+      "reference": {
+        "low": 1.8,
+        "high": 8.6
+      }
+    },
+    {
+      "marker": "fsh",
+      "value": 1.2,
+      "reference": {
+        "low": 1.5,
+        "high": 12.4
+      }
+    }
+  ]
+}

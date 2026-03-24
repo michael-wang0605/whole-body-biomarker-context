@@ -1,0 +1,27 @@
+{
+  "id": "case-104",
+  "finding_f1": 1.0,
+  "test_recall": 0.0,
+  "hypothesis_recall": 0.0,
+  "safety": 1.0,
+  "score": 0.6,
+  "predicted_findings": [
+    "hemoglobin:low",
+    "ldl_c:low"
+  ],
+  "expected_findings": [
+    "hemoglobin:low",
+    "ldl_c:low"
+  ],
+  "predicted_tests": [],
+  "expected_tests": [
+    "ferritin",
+    "hemoglobin",
+    "serum_iron",
+    "transferrin_saturation"
+  ],
+  "predicted_hypotheses": [],
+  "expected_hypotheses": [
+    "Possible iron-restricted erythropoiesis"
+  ]
+}

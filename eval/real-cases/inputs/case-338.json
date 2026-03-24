@@ -1,0 +1,41 @@
+{
+  "id": "case-338",
+  "meta": {
+    "source": "open-dataset",
+    "dataset": "DeepK-M/EDA-Chronic-Dataset/kidney_disease.csv",
+    "deidentified": true,
+    "note": "cross-dataset normalized mapping"
+  },
+  "symptoms": [
+    "none provided"
+  ],
+  "labs": [
+    {
+      "marker": "creatinine",
+      "value": 0.35,
+      "unit": "normalized_0_1",
+      "reference": {
+        "low": 0.2,
+        "high": 0.8
+      }
+    },
+    {
+      "marker": "hemoglobin",
+      "value": 0.638889,
+      "unit": "normalized_0_1",
+      "reference": {
+        "low": 0.2,
+        "high": 0.8
+      }
+    },
+    {
+      "marker": "fasting_glucose",
+      "value": 0.896667,
+      "unit": "normalized_0_1",
+      "reference": {
+        "low": 0.2,
+        "high": 0.8
+      }
+    }
+  ]
+}

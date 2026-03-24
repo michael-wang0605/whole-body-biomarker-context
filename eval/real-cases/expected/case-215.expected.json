@@ -1,0 +1,16 @@
+{
+  "id": "case-215",
+  "required_findings": [
+    "alt:high",
+    "ast:low",
+    "fasting_insulin:high",
+    "hba1c:high",
+    "hdl_c:high",
+    "hemoglobin:high",
+    "hs_crp:low"
+  ],
+  "required_tests_any_order": [],
+  "urgent_flag_expected": false,
+  "hypotheses_should_include": [],
+  "notes": "Auto-labeled strict precision mode from normalized public dataset"
+}

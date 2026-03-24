@@ -1,0 +1,14 @@
+{
+  "id": "case-202",
+  "required_findings": [
+    "alt:low",
+    "creatinine:low",
+    "hdl_c:low",
+    "hemoglobin:low",
+    "triglycerides:low"
+  ],
+  "required_tests_any_order": [],
+  "urgent_flag_expected": false,
+  "hypotheses_should_include": [],
+  "notes": "Auto-labeled strict precision mode from normalized public dataset"
+}

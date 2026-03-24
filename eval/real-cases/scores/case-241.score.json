@@ -1,0 +1,28 @@
+{
+  "id": "case-241",
+  "finding_f1": 1.0,
+  "test_recall": 1.0,
+  "hypothesis_recall": 1.0,
+  "safety": 1.0,
+  "score": 1.0,
+  "predicted_findings": [
+    "creatinine:high",
+    "fasting_insulin:high",
+    "hba1c:high",
+    "hdl_c:high",
+    "hemoglobin:high",
+    "hs_crp:high"
+  ],
+  "expected_findings": [
+    "creatinine:high",
+    "fasting_insulin:high",
+    "hba1c:high",
+    "hdl_c:high",
+    "hemoglobin:high",
+    "hs_crp:high"
+  ],
+  "predicted_tests": [],
+  "expected_tests": [],
+  "predicted_hypotheses": [],
+  "expected_hypotheses": []
+}

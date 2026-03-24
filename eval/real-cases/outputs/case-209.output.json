@@ -1,0 +1,118 @@
+{
+  "context_completeness": {
+    "provided_labs": 10,
+    "provided_symptoms": 1,
+    "has_lifestyle": false,
+    "has_medications": false,
+    "has_history": false
+  },
+  "system_observations": {
+    "metabolic": [
+      "fasting_insulin is high (0.978484)",
+      "triglycerides is high (0.800184)",
+      "hba1c is high (0.851108)",
+      "hdl_c is low (0.00468)"
+    ],
+    "cardiovascular": [
+      "triglycerides is high (0.800184)",
+      "ldl_c is high (0.916675)",
+      "hdl_c is low (0.00468)"
+    ],
+    "liver_kidney": [
+      "ast is low (0.038304)",
+      "creatinine is high (0.861065)"
+    ],
+    "inflammation_immune": [
+      "hs_crp is low (0.061762)"
+    ]
+  },
+  "key_findings": [
+    {
+      "marker": "fasting_insulin",
+      "status": "high",
+      "value": 0.978484,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "triglycerides",
+      "status": "high",
+      "value": 0.800184,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hba1c",
+      "status": "high",
+      "value": 0.851108,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "ldl_c",
+      "status": "high",
+      "value": 0.916675,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hdl_c",
+      "status": "low",
+      "value": 0.00468,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "ast",
+      "status": "low",
+      "value": 0.038304,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "creatinine",
+      "status": "high",
+      "value": 0.861065,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hs_crp",
+      "status": "low",
+      "value": 0.061762,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    }
+  ],
+  "hypotheses": [
+    {
+      "name": "Possible insulin resistance phenotype",
+      "confidence": "high",
+      "support_count": 4,
+      "supporting_observations": [
+        "fasting_insulin:high",
+        "triglycerides:high",
+        "hdl_c:low",
+        "hba1c:high"
+      ],
+      "missing_key_markers": []
+    }
+  ],
+  "recommended_tests": [
+    "alt",
+    "ast",
+    "fasting_glucose",
+    "fasting_insulin",
+    "hba1c",
+    "hdl_c",
+    "triglycerides"
+  ],
+  "evidence_queries": [
+    "Mechanisms and differential diagnosis for possible insulin resistance phenotype with biomarker constellation and confounders."
+  ],
+  "safety": {
+    "urgent_clinical_review_recommended": false,
+    "matched_red_flags": [],
+    "note": "Educational decision-support only. Not a diagnosis."
+  }
+}

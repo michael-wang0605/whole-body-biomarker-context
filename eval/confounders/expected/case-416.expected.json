@@ -1,0 +1,15 @@
+{
+  "id": "case-416",
+  "required_findings": [
+    "free_t3:low",
+    "free_t4:low",
+    "tsh:high"
+  ],
+  "required_tests_any_order": [],
+  "urgent_flag_expected": false,
+  "hypotheses_should_include": [
+    "Possible thyroid-axis contribution"
+  ],
+  "confounder": "baseline-no-confounder",
+  "notes": "none"
+}

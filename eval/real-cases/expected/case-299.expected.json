@@ -1,0 +1,13 @@
+{
+  "id": "case-299",
+  "required_findings": [
+    "ast:high",
+    "hba1c:low",
+    "hemoglobin:high",
+    "triglycerides:high"
+  ],
+  "required_tests_any_order": [],
+  "urgent_flag_expected": false,
+  "hypotheses_should_include": [],
+  "notes": "Auto-labeled strict precision mode from normalized public dataset"
+}

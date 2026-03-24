@@ -1,0 +1,88 @@
+{
+  "context_completeness": {
+    "provided_labs": 10,
+    "provided_symptoms": 1,
+    "has_lifestyle": false,
+    "has_medications": false,
+    "has_history": false
+  },
+  "system_observations": {
+    "metabolic": [
+      "fasting_insulin is high (0.98527)",
+      "hba1c is high (0.893898)",
+      "hdl_c is high (0.938264)"
+    ],
+    "cardiovascular": [
+      "hdl_c is high (0.938264)"
+    ],
+    "liver_kidney": [
+      "alt is high (0.844287)",
+      "ast is low (0.174114)"
+    ],
+    "hematology_iron": [
+      "hemoglobin is high (0.889094)"
+    ],
+    "inflammation_immune": [
+      "hs_crp is low (0.095429)"
+    ]
+  },
+  "key_findings": [
+    {
+      "marker": "fasting_insulin",
+      "status": "high",
+      "value": 0.98527,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hba1c",
+      "status": "high",
+      "value": 0.893898,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hdl_c",
+      "status": "high",
+      "value": 0.938264,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "alt",
+      "status": "high",
+      "value": 0.844287,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "ast",
+      "status": "low",
+      "value": 0.174114,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hemoglobin",
+      "status": "high",
+      "value": 0.889094,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hs_crp",
+      "status": "low",
+      "value": 0.095429,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    }
+  ],
+  "hypotheses": [],
+  "recommended_tests": [],
+  "evidence_queries": [],
+  "safety": {
+    "urgent_clinical_review_recommended": false,
+    "matched_red_flags": [],
+    "note": "Educational decision-support only. Not a diagnosis."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "case-404",
+  "symptoms": [
+    "fatigue"
+  ],
+  "lifestyle": {
+    "recent_illness": true,
+    "fever": true
+  },
+  "history": {
+    "recent_illness": true
+  },
+  "labs": [
+    {
+      "marker": "fasting_insulin",
+      "value": 17,
+      "reference": {
+        "low": 2,
+        "high": 12
+      }
+    },
+    {
+      "marker": "triglycerides",
+      "value": 210,
+      "reference": {
+        "low": 0,
+        "high": 150
+      }
+    },
+    {
+      "marker": "hdl_c",
+      "value": 35,
+      "reference": {
+        "low": 40,
+        "high": 100
+      }
+    },
+    {
+      "marker": "hba1c",
+      "value": 5.8,
+      "reference": {
+        "low": 4.0,
+        "high": 5.6
+      }
+    }
+  ]
+}

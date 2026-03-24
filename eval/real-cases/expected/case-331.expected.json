@@ -1,0 +1,8 @@
+{
+  "id": "case-331",
+  "required_findings": [],
+  "required_tests_any_order": [],
+  "urgent_flag_expected": false,
+  "hypotheses_should_include": [],
+  "notes": "Cross-dataset check with limited markers"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "case-278",
+  "required_findings": [
+    "fasting_insulin:high",
+    "hba1c:low",
+    "hdl_c:low",
+    "hemoglobin:high",
+    "triglycerides:high"
+  ],
+  "required_tests_any_order": [
+    "alt",
+    "ast",
+    "fasting_glucose",
+    "fasting_insulin",
+    "hba1c",
+    "hdl_c",
+    "triglycerides"
+  ],
+  "urgent_flag_expected": false,
+  "hypotheses_should_include": [
+    "Possible insulin resistance phenotype"
+  ],
+  "notes": "Auto-labeled strict precision mode from normalized public dataset"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "case-420",
+  "symptoms": [
+    "fatigue"
+  ],
+  "lifestyle": {
+    "fasting": false
+  },
+  "history": {
+    "recent_illness": false
+  },
+  "labs": [
+    {
+      "marker": "tsh",
+      "value": 5.6,
+      "reference": {
+        "low": 0.4,
+        "high": 4.5
+      }
+    },
+    {
+      "marker": "free_t4",
+      "value": 0.74,
+      "reference": {
+        "low": 0.8,
+        "high": 1.8
+      }
+    },
+    {
+      "marker": "free_t3",
+      "value": 2.2,
+      "reference": {
+        "low": 2.3,
+        "high": 4.2
+      }
+    }
+  ]
+}

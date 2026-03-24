@@ -1,0 +1,15 @@
+{
+  "id": "case-411",
+  "required_findings": [
+    "ferritin:low",
+    "hemoglobin:low",
+    "transferrin_saturation:low"
+  ],
+  "required_tests_any_order": [],
+  "urgent_flag_expected": false,
+  "hypotheses_should_include": [
+    "Possible iron-restricted erythropoiesis"
+  ],
+  "confounder": "baseline-no-confounder",
+  "notes": "none"
+}

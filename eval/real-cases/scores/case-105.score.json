@@ -1,0 +1,37 @@
+{
+  "id": "case-105",
+  "finding_f1": 1.0,
+  "test_recall": 0.0,
+  "hypothesis_recall": 0.0,
+  "safety": 1.0,
+  "score": 0.6,
+  "predicted_findings": [
+    "hba1c:low",
+    "hdl_c:high",
+    "hemoglobin:low",
+    "ldl_c:high"
+  ],
+  "expected_findings": [
+    "hba1c:low",
+    "hdl_c:high",
+    "hemoglobin:low",
+    "ldl_c:high"
+  ],
+  "predicted_tests": [],
+  "expected_tests": [
+    "apob",
+    "ferritin",
+    "hdl_c",
+    "hemoglobin",
+    "ldl_c",
+    "non_hdl_c",
+    "serum_iron",
+    "transferrin_saturation",
+    "triglycerides"
+  ],
+  "predicted_hypotheses": [],
+  "expected_hypotheses": [
+    "Possible atherogenic lipid burden",
+    "Possible iron-restricted erythropoiesis"
+  ]
+}

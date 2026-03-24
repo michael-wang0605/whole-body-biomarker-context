@@ -1,0 +1,77 @@
+{
+  "context_completeness": {
+    "provided_labs": 10,
+    "provided_symptoms": 1,
+    "has_lifestyle": false,
+    "has_medications": false,
+    "has_history": false
+  },
+  "system_observations": {
+    "metabolic": [
+      "fasting_insulin is high (0.989349)",
+      "hba1c is low (0.024822)"
+    ],
+    "cardiovascular": [
+      "ldl_c is low (0.182136)"
+    ],
+    "liver_kidney": [
+      "alt is low (0.091204)",
+      "ast is low (0.091185)"
+    ],
+    "inflammation_immune": [
+      "hs_crp is low (0.106388)"
+    ]
+  },
+  "key_findings": [
+    {
+      "marker": "fasting_insulin",
+      "status": "high",
+      "value": 0.989349,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hba1c",
+      "status": "low",
+      "value": 0.024822,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "ldl_c",
+      "status": "low",
+      "value": 0.182136,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "alt",
+      "status": "low",
+      "value": 0.091204,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "ast",
+      "status": "low",
+      "value": 0.091185,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hs_crp",
+      "status": "low",
+      "value": 0.106388,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    }
+  ],
+  "hypotheses": [],
+  "recommended_tests": [],
+  "evidence_queries": [],
+  "safety": {
+    "urgent_clinical_review_recommended": false,
+    "matched_red_flags": [],
+    "note": "Educational decision-support only. Not a diagnosis."
+  }
+}

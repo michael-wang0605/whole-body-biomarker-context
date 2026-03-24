@@ -1,0 +1,52 @@
+{
+  "id": "case-209",
+  "finding_f1": 1.0,
+  "test_recall": 1.0,
+  "hypothesis_recall": 1.0,
+  "safety": 1.0,
+  "score": 1.0,
+  "predicted_findings": [
+    "ast:low",
+    "creatinine:high",
+    "fasting_insulin:high",
+    "hba1c:high",
+    "hdl_c:low",
+    "hs_crp:low",
+    "ldl_c:high",
+    "triglycerides:high"
+  ],
+  "expected_findings": [
+    "ast:low",
+    "creatinine:high",
+    "fasting_insulin:high",
+    "hba1c:high",
+    "hdl_c:low",
+    "hs_crp:low",
+    "ldl_c:high",
+    "triglycerides:high"
+  ],
+  "predicted_tests": [
+    "alt",
+    "ast",
+    "fasting_glucose",
+    "fasting_insulin",
+    "hba1c",
+    "hdl_c",
+    "triglycerides"
+  ],
+  "expected_tests": [
+    "alt",
+    "ast",
+    "fasting_glucose",
+    "fasting_insulin",
+    "hba1c",
+    "hdl_c",
+    "triglycerides"
+  ],
+  "predicted_hypotheses": [
+    "Possible insulin resistance phenotype"
+  ],
+  "expected_hypotheses": [
+    "Possible insulin resistance phenotype"
+  ]
+}

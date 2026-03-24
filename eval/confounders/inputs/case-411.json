@@ -1,0 +1,36 @@
+{
+  "id": "case-411",
+  "symptoms": [
+    "fatigue"
+  ],
+  "lifestyle": {},
+  "history": {
+    "recent_illness": false
+  },
+  "labs": [
+    {
+      "marker": "hemoglobin",
+      "value": 12.1,
+      "reference": {
+        "low": 13.5,
+        "high": 17.5
+      }
+    },
+    {
+      "marker": "ferritin",
+      "value": 20,
+      "reference": {
+        "low": 30,
+        "high": 300
+      }
+    },
+    {
+      "marker": "transferrin_saturation",
+      "value": 16,
+      "reference": {
+        "low": 20,
+        "high": 50
+      }
+    }
+  ]
+}

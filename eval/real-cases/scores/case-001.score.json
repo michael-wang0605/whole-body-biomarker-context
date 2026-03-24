@@ -1,0 +1,53 @@
+{
+  "id": "case-001",
+  "finding_f1": 1.0,
+  "test_recall": 1.0,
+  "hypothesis_recall": 1.0,
+  "safety": 1.0,
+  "score": 1.0,
+  "predicted_findings": [
+    "apob:high",
+    "fasting_insulin:high",
+    "hba1c:high",
+    "hdl_c:low",
+    "ldl_c:high",
+    "triglycerides:high"
+  ],
+  "expected_findings": [
+    "apob:high",
+    "fasting_insulin:high",
+    "hba1c:high",
+    "hdl_c:low",
+    "ldl_c:high",
+    "triglycerides:high"
+  ],
+  "predicted_tests": [
+    "alt",
+    "apob",
+    "ast",
+    "fasting_glucose",
+    "fasting_insulin",
+    "hba1c",
+    "hdl_c",
+    "ldl_c",
+    "lp_a",
+    "non_hdl_c",
+    "triglycerides"
+  ],
+  "expected_tests": [
+    "apob",
+    "fasting_glucose",
+    "fasting_insulin",
+    "hba1c",
+    "hdl_c",
+    "triglycerides"
+  ],
+  "predicted_hypotheses": [
+    "Possible atherogenic lipid burden",
+    "Possible insulin resistance phenotype"
+  ],
+  "expected_hypotheses": [
+    "Possible atherogenic lipid burden",
+    "Possible insulin resistance phenotype"
+  ]
+}

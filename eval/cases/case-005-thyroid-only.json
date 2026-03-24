@@ -1,0 +1,56 @@
+{
+  "id": "case-005-thyroid-only",
+  "input": {
+    "symptoms": [
+      "cold intolerance",
+      "constipation"
+    ],
+    "labs": [
+      {
+        "marker": "tsh",
+        "value": 6.2,
+        "unit": "uIU/mL",
+        "reference": {
+          "low": 0.4,
+          "high": 4.5
+        }
+      },
+      {
+        "marker": "free_t4",
+        "value": 0.72,
+        "unit": "ng/dL",
+        "reference": {
+          "low": 0.8,
+          "high": 1.8
+        }
+      },
+      {
+        "marker": "free_t3",
+        "value": 2.1,
+        "unit": "pg/mL",
+        "reference": {
+          "low": 2.3,
+          "high": 4.2
+        }
+      }
+    ]
+  },
+  "expected": {
+    "required_findings": [
+      "tsh:high",
+      "free_t4:low",
+      "free_t3:low"
+    ],
+    "required_tests_any_order": [
+      "tsh",
+      "free_t4",
+      "free_t3",
+      "tpo_ab",
+      "tg_ab"
+    ],
+    "urgent_flag_expected": false,
+    "hypotheses_should_include": [
+      "Possible thyroid-axis contribution"
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "case-010-normal-panel",
+  "input": {
+    "symptoms": [
+      "routine checkup"
+    ],
+    "labs": [
+      {
+        "marker": "fasting_insulin",
+        "value": 6,
+        "unit": "uIU/mL",
+        "reference": {
+          "low": 2,
+          "high": 12
+        }
+      },
+      {
+        "marker": "triglycerides",
+        "value": 95,
+        "unit": "mg/dL",
+        "reference": {
+          "low": 0,
+          "high": 150
+        }
+      },
+      {
+        "marker": "hdl_c",
+        "value": 55,
+        "unit": "mg/dL",
+        "reference": {
+          "low": 40,
+          "high": 100
+        }
+      },
+      {
+        "marker": "hba1c",
+        "value": 5.1,
+        "unit": "%",
+        "reference": {
+          "low": 4.0,
+          "high": 5.6
+        }
+      },
+      {
+        "marker": "ldl_c",
+        "value": 105,
+        "unit": "mg/dL",
+        "reference": {
+          "low": 0,
+          "high": 130
+        }
+      },
+      {
+        "marker": "tsh",
+        "value": 2.0,
+        "unit": "uIU/mL",
+        "reference": {
+          "low": 0.4,
+          "high": 4.5
+        }
+      }
+    ]
+  },
+  "expected": {
+    "required_findings": [],
+    "required_tests_any_order": [],
+    "urgent_flag_expected": false,
+    "hypotheses_should_include": []
+  }
+}

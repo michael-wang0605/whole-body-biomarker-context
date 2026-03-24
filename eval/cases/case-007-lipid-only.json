@@ -1,0 +1,56 @@
+{
+  "id": "case-007-lipid-only",
+  "input": {
+    "symptoms": [
+      "none"
+    ],
+    "labs": [
+      {
+        "marker": "ldl_c",
+        "value": 176,
+        "unit": "mg/dL",
+        "reference": {
+          "low": 0,
+          "high": 130
+        }
+      },
+      {
+        "marker": "apob",
+        "value": 119,
+        "unit": "mg/dL",
+        "reference": {
+          "low": 0,
+          "high": 90
+        }
+      },
+      {
+        "marker": "non_hdl_c",
+        "value": 201,
+        "unit": "mg/dL",
+        "reference": {
+          "low": 0,
+          "high": 160
+        }
+      }
+    ]
+  },
+  "expected": {
+    "required_findings": [
+      "ldl_c:high",
+      "apob:high",
+      "non_hdl_c:high"
+    ],
+    "required_tests_any_order": [
+      "apob",
+      "ldl_c",
+      "non_hdl_c",
+      "lp_a",
+      "triglycerides",
+      "hdl_c"
+    ],
+    "urgent_flag_expected": false,
+    "hypotheses_should_include": [
+      "Possible atherogenic lipid burden"
+    ]
+  }
+}

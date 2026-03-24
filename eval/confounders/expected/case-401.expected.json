@@ -1,0 +1,16 @@
+{
+  "id": "case-401",
+  "required_findings": [
+    "fasting_insulin:high",
+    "hba1c:high",
+    "hdl_c:low",
+    "triglycerides:high"
+  ],
+  "required_tests_any_order": [],
+  "urgent_flag_expected": false,
+  "hypotheses_should_include": [
+    "Possible insulin resistance phenotype"
+  ],
+  "confounder": "baseline-no-confounder",
+  "notes": "none"
+}

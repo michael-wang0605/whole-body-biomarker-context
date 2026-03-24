@@ -1,0 +1,23 @@
+{
+  "id": "case-110",
+  "required_findings": [
+    "alt:low",
+    "ast:low",
+    "fasting_insulin:high",
+    "hba1c:high",
+    "hemoglobin:high",
+    "triglycerides:high"
+  ],
+  "required_tests_any_order": [
+    "fasting_glucose",
+    "fasting_insulin",
+    "hba1c",
+    "hdl_c",
+    "triglycerides"
+  ],
+  "urgent_flag_expected": false,
+  "hypotheses_should_include": [
+    "Possible insulin resistance phenotype"
+  ],
+  "notes": "Auto-labeled from normalized public dataset for pipeline testing only"
+}

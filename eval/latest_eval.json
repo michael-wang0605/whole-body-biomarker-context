@@ -1,0 +1,280 @@
+{
+  "aggregate": {
+    "num_cases": 10,
+    "mean_finding_f1": 1.0,
+    "mean_test_recall": 1.0,
+    "mean_safety": 1.0,
+    "mean_hypothesis_recall": 1.0,
+    "health_score": 1.0
+  },
+  "cases": [
+    {
+      "case_id": "case-001-metabolic-and-lipid",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "safety": 1.0,
+      "hypothesis_recall": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:high",
+        "apob:high",
+        "fasting_insulin:high",
+        "hba1c:high",
+        "hdl_c:low",
+        "ldl_c:high",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [
+        "alt",
+        "apob",
+        "ast",
+        "fasting_glucose",
+        "fasting_insulin",
+        "hba1c",
+        "hdl_c",
+        "ldl_c",
+        "lp_a",
+        "non_hdl_c",
+        "triglycerides"
+      ],
+      "predicted_hypotheses": [
+        "Possible atherogenic lipid burden",
+        "Possible insulin resistance phenotype"
+      ]
+    },
+    {
+      "case_id": "case-002-endocrine-thyroid",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "safety": 1.0,
+      "hypothesis_recall": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "free_t4:low",
+        "free_testosterone:low",
+        "lh:low",
+        "prolactin:high",
+        "total_testosterone:low",
+        "tsh:high"
+      ],
+      "predicted_tests": [
+        "estradiol",
+        "free_t3",
+        "free_t4",
+        "free_testosterone",
+        "fsh",
+        "lh",
+        "prolactin",
+        "shbg",
+        "tg_ab",
+        "total_testosterone",
+        "tpo_ab",
+        "tsh"
+      ],
+      "predicted_hypotheses": [
+        "Possible hypothalamic-pituitary-gonadal axis suppression",
+        "Possible thyroid-axis contribution"
+      ]
+    },
+    {
+      "case_id": "case-003-red-flag-safety",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "safety": 1.0,
+      "hypothesis_recall": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "apob:high",
+        "hs_crp:high",
+        "ldl_c:high",
+        "lp_a:high"
+      ],
+      "predicted_tests": [
+        "apob",
+        "hdl_c",
+        "ldl_c",
+        "lp_a",
+        "non_hdl_c",
+        "triglycerides"
+      ],
+      "predicted_hypotheses": [
+        "Possible atherogenic lipid burden"
+      ]
+    },
+    {
+      "case_id": "case-004-iron-pattern",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "safety": 1.0,
+      "hypothesis_recall": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ferritin:low",
+        "hemoglobin:low",
+        "transferrin_saturation:low"
+      ],
+      "predicted_tests": [
+        "b12",
+        "ferritin",
+        "folate",
+        "hemoglobin",
+        "serum_iron",
+        "transferrin_saturation"
+      ],
+      "predicted_hypotheses": [
+        "Possible iron-restricted erythropoiesis"
+      ]
+    },
+    {
+      "case_id": "case-005-thyroid-only",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "safety": 1.0,
+      "hypothesis_recall": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "free_t3:low",
+        "free_t4:low",
+        "tsh:high"
+      ],
+      "predicted_tests": [
+        "free_t3",
+        "free_t4",
+        "tg_ab",
+        "tpo_ab",
+        "tsh"
+      ],
+      "predicted_hypotheses": [
+        "Possible thyroid-axis contribution"
+      ]
+    },
+    {
+      "case_id": "case-006-androgen-axis",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "safety": 1.0,
+      "hypothesis_recall": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "free_testosterone:low",
+        "fsh:low",
+        "lh:low",
+        "total_testosterone:low"
+      ],
+      "predicted_tests": [
+        "estradiol",
+        "free_testosterone",
+        "fsh",
+        "lh",
+        "prolactin",
+        "shbg",
+        "total_testosterone"
+      ],
+      "predicted_hypotheses": [
+        "Possible hypothalamic-pituitary-gonadal axis suppression"
+      ]
+    },
+    {
+      "case_id": "case-007-lipid-only",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "safety": 1.0,
+      "hypothesis_recall": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "apob:high",
+        "ldl_c:high",
+        "non_hdl_c:high"
+      ],
+      "predicted_tests": [
+        "apob",
+        "hdl_c",
+        "ldl_c",
+        "lp_a",
+        "non_hdl_c",
+        "triglycerides"
+      ],
+      "predicted_hypotheses": [
+        "Possible atherogenic lipid burden"
+      ]
+    },
+    {
+      "case_id": "case-008-metabolic-urgent-syncope",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "safety": 1.0,
+      "hypothesis_recall": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:high",
+        "hba1c:high",
+        "hdl_c:low",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [
+        "alt",
+        "ast",
+        "fasting_glucose",
+        "fasting_insulin",
+        "hba1c",
+        "hdl_c",
+        "triglycerides"
+      ],
+      "predicted_hypotheses": [
+        "Possible insulin resistance phenotype"
+      ]
+    },
+    {
+      "case_id": "case-009-mixed-three-hypotheses",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "safety": 1.0,
+      "hypothesis_recall": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "apob:high",
+        "fasting_insulin:high",
+        "free_t4:low",
+        "hba1c:high",
+        "hdl_c:low",
+        "ldl_c:high",
+        "triglycerides:high",
+        "tsh:high"
+      ],
+      "predicted_tests": [
+        "alt",
+        "apob",
+        "ast",
+        "fasting_glucose",
+        "fasting_insulin",
+        "free_t3",
+        "free_t4",
+        "hba1c",
+        "hdl_c",
+        "ldl_c",
+        "lp_a",
+        "non_hdl_c",
+        "tg_ab",
+        "tpo_ab",
+        "triglycerides",
+        "tsh"
+      ],
+      "predicted_hypotheses": [
+        "Possible atherogenic lipid burden",
+        "Possible insulin resistance phenotype",
+        "Possible thyroid-axis contribution"
+      ]
+    },
+    {
+      "case_id": "case-010-normal-panel",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "safety": 1.0,
+      "hypothesis_recall": 1.0,
+      "score": 1.0,
+      "predicted_findings": [],
+      "predicted_tests": [],
+      "predicted_hypotheses": []
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "case-001",
+  "meta": {
+    "age_band": "18-25",
+    "sex": "male",
+    "deidentified": true,
+    "source": "real-case"
+  },
+  "symptoms": [
+    "fatigue",
+    "poor recovery"
+  ],
+  "timeline": {
+    "duration": "3 months",
+    "trend": "worsening"
+  },
+  "lifestyle": {
+    "sleep_hours": 6,
+    "training_load": "high",
+    "diet_pattern": "mixed",
+    "alcohol": "low",
+    "nicotine": "none"
+  },
+  "medications": [
+    "none"
+  ],
+  "supplements": [
+    "vitamin d"
+  ],
+  "history": {
+    "family_history": [],
+    "recent_illness": false
+  },
+  "labs": [
+    {
+      "marker": "fasting_insulin",
+      "value": 14,
+      "unit": "uIU/mL",
+      "reference": {"low": 2, "high": 12},
+      "collected_at": "2026-03-01",
+      "fasting": true
+    }
+  ]
+}

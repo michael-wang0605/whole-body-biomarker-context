@@ -1,0 +1,33 @@
+{
+  "id": "case-002-endocrine-thyroid",
+  "input": {
+    "symptoms": ["low libido", "low energy", "cold intolerance"],
+    "medications": ["none"],
+    "labs": [
+      {"marker": "total_testosterone", "value": 235, "unit": "ng/dL", "reference": {"low": 300, "high": 1000}},
+      {"marker": "free_testosterone", "value": 5.2, "unit": "ng/dL", "reference": {"low": 9.0, "high": 30.0}},
+      {"marker": "lh", "value": 1.1, "unit": "IU/L", "reference": {"low": 1.8, "high": 8.6}},
+      {"marker": "fsh", "value": 1.7, "unit": "IU/L", "reference": {"low": 1.5, "high": 12.4}},
+      {"marker": "shbg", "value": 56, "unit": "nmol/L", "reference": {"low": 10, "high": 57}},
+      {"marker": "tsh", "value": 5.6, "unit": "uIU/mL", "reference": {"low": 0.4, "high": 4.5}},
+      {"marker": "free_t4", "value": 0.7, "unit": "ng/dL", "reference": {"low": 0.8, "high": 1.8}},
+      {"marker": "prolactin", "value": 18, "unit": "ng/mL", "reference": {"low": 4, "high": 15}}
+    ]
+  },
+  "expected": {
+    "required_findings": [
+      "total_testosterone:low",
+      "free_testosterone:low",
+      "lh:low",
+      "tsh:high",
+      "free_t4:low",
+      "prolactin:high"
+    ],
+    "required_tests_any_order": ["total_testosterone", "free_testosterone", "lh", "fsh", "shbg", "prolactin", "tsh", "free_t4", "free_t3"],
+    "urgent_flag_expected": false,
+    "hypotheses_should_include": [
+      "Possible hypothalamic-pituitary-gonadal axis suppression",
+      "Possible thyroid-axis contribution"
+    ]
+  }
+}

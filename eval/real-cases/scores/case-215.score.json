@@ -1,0 +1,30 @@
+{
+  "id": "case-215",
+  "finding_f1": 1.0,
+  "test_recall": 1.0,
+  "hypothesis_recall": 1.0,
+  "safety": 1.0,
+  "score": 1.0,
+  "predicted_findings": [
+    "alt:high",
+    "ast:low",
+    "fasting_insulin:high",
+    "hba1c:high",
+    "hdl_c:high",
+    "hemoglobin:high",
+    "hs_crp:low"
+  ],
+  "expected_findings": [
+    "alt:high",
+    "ast:low",
+    "fasting_insulin:high",
+    "hba1c:high",
+    "hdl_c:high",
+    "hemoglobin:high",
+    "hs_crp:low"
+  ],
+  "predicted_tests": [],
+  "expected_tests": [],
+  "predicted_hypotheses": [],
+  "expected_hypotheses": []
+}

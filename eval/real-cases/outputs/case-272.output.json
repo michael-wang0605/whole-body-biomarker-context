@@ -1,0 +1,87 @@
+{
+  "context_completeness": {
+    "provided_labs": 10,
+    "provided_symptoms": 1,
+    "has_lifestyle": false,
+    "has_medications": false,
+    "has_history": false
+  },
+  "system_observations": {
+    "metabolic": [
+      "fasting_insulin is high (0.967173)",
+      "triglycerides is low (0.016743)",
+      "hdl_c is low (0.099409)"
+    ],
+    "cardiovascular": [
+      "triglycerides is low (0.016743)",
+      "ldl_c is low (0.147637)",
+      "hdl_c is low (0.099409)"
+    ],
+    "liver_kidney": [
+      "alt is high (0.893327)",
+      "ast is low (0.040998)"
+    ],
+    "inflammation_immune": [
+      "hs_crp is low (0.04951)"
+    ]
+  },
+  "key_findings": [
+    {
+      "marker": "fasting_insulin",
+      "status": "high",
+      "value": 0.967173,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "triglycerides",
+      "status": "low",
+      "value": 0.016743,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "ldl_c",
+      "status": "low",
+      "value": 0.147637,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hdl_c",
+      "status": "low",
+      "value": 0.099409,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "alt",
+      "status": "high",
+      "value": 0.893327,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "ast",
+      "status": "low",
+      "value": 0.040998,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hs_crp",
+      "status": "low",
+      "value": 0.04951,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    }
+  ],
+  "hypotheses": [],
+  "recommended_tests": [],
+  "evidence_queries": [],
+  "safety": {
+    "urgent_clinical_review_recommended": false,
+    "matched_red_flags": [],
+    "note": "Educational decision-support only. Not a diagnosis."
+  }
+}

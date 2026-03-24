@@ -1,0 +1,18 @@
+{
+  "id": "case-332",
+  "finding_f1": 1.0,
+  "test_recall": 1.0,
+  "hypothesis_recall": 1.0,
+  "safety": 1.0,
+  "score": 1.0,
+  "predicted_findings": [
+    "creatinine:low"
+  ],
+  "expected_findings": [
+    "creatinine:low"
+  ],
+  "predicted_tests": [],
+  "expected_tests": [],
+  "predicted_hypotheses": [],
+  "expected_hypotheses": []
+}

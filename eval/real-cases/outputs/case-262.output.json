@@ -1,0 +1,71 @@
+{
+  "context_completeness": {
+    "provided_labs": 10,
+    "provided_symptoms": 1,
+    "has_lifestyle": false,
+    "has_medications": false,
+    "has_history": false
+  },
+  "system_observations": {
+    "metabolic": [
+      "triglycerides is high (0.80335)",
+      "hba1c is high (0.970448)",
+      "hdl_c is high (0.94697)"
+    ],
+    "cardiovascular": [
+      "triglycerides is high (0.80335)",
+      "hdl_c is high (0.94697)"
+    ],
+    "liver_kidney": [
+      "alt is low (0.051294)"
+    ],
+    "inflammation_immune": [
+      "hs_crp is high (0.945561)"
+    ]
+  },
+  "key_findings": [
+    {
+      "marker": "triglycerides",
+      "status": "high",
+      "value": 0.80335,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hba1c",
+      "status": "high",
+      "value": 0.970448,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hdl_c",
+      "status": "high",
+      "value": 0.94697,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "alt",
+      "status": "low",
+      "value": 0.051294,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hs_crp",
+      "status": "high",
+      "value": 0.945561,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    }
+  ],
+  "hypotheses": [],
+  "recommended_tests": [],
+  "evidence_queries": [],
+  "safety": {
+    "urgent_clinical_review_recommended": false,
+    "matched_red_flags": [],
+    "note": "Educational decision-support only. Not a diagnosis."
+  }
+}

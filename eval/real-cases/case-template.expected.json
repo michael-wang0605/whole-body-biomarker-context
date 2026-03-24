@@ -1,0 +1,16 @@
+{
+  "id": "case-001",
+  "required_findings": [
+    "fasting_insulin:high"
+  ],
+  "required_tests_any_order": [
+    "fasting_glucose",
+    "fasting_insulin",
+    "hba1c"
+  ],
+  "urgent_flag_expected": false,
+  "hypotheses_should_include": [
+    "Possible insulin resistance phenotype"
+  ],
+  "notes": "Reference labels from clinician/research consensus."
+}

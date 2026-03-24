@@ -1,0 +1,31 @@
+{
+  "id": "case-409",
+  "symptoms": [
+    "fatigue"
+  ],
+  "lifestyle": {
+    "recent_illness": true,
+    "fever": true
+  },
+  "history": {
+    "recent_illness": true
+  },
+  "labs": [
+    {
+      "marker": "ldl_c",
+      "value": 175,
+      "reference": {
+        "low": 0,
+        "high": 130
+      }
+    },
+    {
+      "marker": "apob",
+      "value": 118,
+      "reference": {
+        "low": 0,
+        "high": 90
+      }
+    }
+  ]
+}

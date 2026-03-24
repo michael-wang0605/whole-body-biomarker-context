@@ -1,0 +1,31 @@
+{
+  "id": "case-107",
+  "finding_f1": 1.0,
+  "test_recall": 0.0,
+  "hypothesis_recall": 0.0,
+  "safety": 1.0,
+  "score": 0.6,
+  "predicted_findings": [
+    "alt:low",
+    "ast:high",
+    "hemoglobin:low",
+    "hs_crp:high"
+  ],
+  "expected_findings": [
+    "alt:low",
+    "ast:high",
+    "hemoglobin:low",
+    "hs_crp:high"
+  ],
+  "predicted_tests": [],
+  "expected_tests": [
+    "ferritin",
+    "hemoglobin",
+    "serum_iron",
+    "transferrin_saturation"
+  ],
+  "predicted_hypotheses": [],
+  "expected_hypotheses": [
+    "Possible iron-restricted erythropoiesis"
+  ]
+}

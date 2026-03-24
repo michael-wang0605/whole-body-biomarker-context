@@ -1,0 +1,52 @@
+{
+  "context_completeness": {
+    "provided_labs": 10,
+    "provided_symptoms": 1,
+    "has_lifestyle": false,
+    "has_medications": false,
+    "has_history": false
+  },
+  "system_observations": {
+    "metabolic": [
+      "fasting_insulin is high (0.895002)",
+      "triglycerides is high (0.938139)"
+    ],
+    "cardiovascular": [
+      "triglycerides is high (0.938139)"
+    ],
+    "hematology_iron": [
+      "hemoglobin is low (0.136202)"
+    ]
+  },
+  "key_findings": [
+    {
+      "marker": "fasting_insulin",
+      "status": "high",
+      "value": 0.895002,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "triglycerides",
+      "status": "high",
+      "value": 0.938139,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hemoglobin",
+      "status": "low",
+      "value": 0.136202,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    }
+  ],
+  "hypotheses": [],
+  "recommended_tests": [],
+  "evidence_queries": [],
+  "safety": {
+    "urgent_clinical_review_recommended": false,
+    "matched_red_flags": [],
+    "note": "Educational decision-support only. Not a diagnosis."
+  }
+}

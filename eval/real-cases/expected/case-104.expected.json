@@ -1,0 +1,18 @@
+{
+  "id": "case-104",
+  "required_findings": [
+    "hemoglobin:low",
+    "ldl_c:low"
+  ],
+  "required_tests_any_order": [
+    "ferritin",
+    "hemoglobin",
+    "serum_iron",
+    "transferrin_saturation"
+  ],
+  "urgent_flag_expected": false,
+  "hypotheses_should_include": [
+    "Possible iron-restricted erythropoiesis"
+  ],
+  "notes": "Auto-labeled from normalized public dataset for pipeline testing only"
+}

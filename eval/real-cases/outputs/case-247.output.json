@@ -1,0 +1,52 @@
+{
+  "context_completeness": {
+    "provided_labs": 10,
+    "provided_symptoms": 1,
+    "has_lifestyle": false,
+    "has_medications": false,
+    "has_history": false
+  },
+  "system_observations": {
+    "metabolic": [
+      "hdl_c is low (0.114082)"
+    ],
+    "cardiovascular": [
+      "hdl_c is low (0.114082)"
+    ],
+    "liver_kidney": [
+      "alt is high (0.935133)",
+      "ast is high (0.823587)"
+    ]
+  },
+  "key_findings": [
+    {
+      "marker": "hdl_c",
+      "status": "low",
+      "value": 0.114082,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "alt",
+      "status": "high",
+      "value": 0.935133,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "ast",
+      "status": "high",
+      "value": 0.823587,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    }
+  ],
+  "hypotheses": [],
+  "recommended_tests": [],
+  "evidence_queries": [],
+  "safety": {
+    "urgent_clinical_review_recommended": false,
+    "matched_red_flags": [],
+    "note": "Educational decision-support only. Not a diagnosis."
+  }
+}

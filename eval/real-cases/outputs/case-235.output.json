@@ -1,0 +1,69 @@
+{
+  "context_completeness": {
+    "provided_labs": 10,
+    "provided_symptoms": 1,
+    "has_lifestyle": false,
+    "has_medications": false,
+    "has_history": false
+  },
+  "system_observations": {
+    "cardiovascular": [
+      "ldl_c is high (0.87972)"
+    ],
+    "liver_kidney": [
+      "alt is low (0.059979)",
+      "ast is high (0.813946)"
+    ],
+    "hematology_iron": [
+      "hemoglobin is low (0.148853)"
+    ],
+    "inflammation_immune": [
+      "hs_crp is low (0.078553)"
+    ]
+  },
+  "key_findings": [
+    {
+      "marker": "ldl_c",
+      "status": "high",
+      "value": 0.87972,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "alt",
+      "status": "low",
+      "value": 0.059979,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "ast",
+      "status": "high",
+      "value": 0.813946,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hemoglobin",
+      "status": "low",
+      "value": 0.148853,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hs_crp",
+      "status": "low",
+      "value": 0.078553,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    }
+  ],
+  "hypotheses": [],
+  "recommended_tests": [],
+  "evidence_queries": [],
+  "safety": {
+    "urgent_clinical_review_recommended": false,
+    "matched_red_flags": [],
+    "note": "Educational decision-support only. Not a diagnosis."
+  }
+}

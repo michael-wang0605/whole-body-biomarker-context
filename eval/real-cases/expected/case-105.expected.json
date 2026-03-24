@@ -1,0 +1,26 @@
+{
+  "id": "case-105",
+  "required_findings": [
+    "hba1c:low",
+    "hdl_c:high",
+    "hemoglobin:low",
+    "ldl_c:high"
+  ],
+  "required_tests_any_order": [
+    "apob",
+    "ferritin",
+    "hdl_c",
+    "hemoglobin",
+    "ldl_c",
+    "non_hdl_c",
+    "serum_iron",
+    "transferrin_saturation",
+    "triglycerides"
+  ],
+  "urgent_flag_expected": false,
+  "hypotheses_should_include": [
+    "Possible atherogenic lipid burden",
+    "Possible iron-restricted erythropoiesis"
+  ],
+  "notes": "Auto-labeled from normalized public dataset for pipeline testing only"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "case-410",
+  "required_findings": [
+    "apob:high",
+    "ldl_c:high"
+  ],
+  "required_tests_any_order": [],
+  "urgent_flag_expected": false,
+  "hypotheses_should_include": [],
+  "confounder": "non-fasting-draw",
+  "notes": "downweight lipid and glucose interpretation"
+}

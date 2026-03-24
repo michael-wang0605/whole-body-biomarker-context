@@ -1,0 +1,44 @@
+{
+  "id": "case-261",
+  "finding_f1": 1.0,
+  "test_recall": 1.0,
+  "hypothesis_recall": 1.0,
+  "safety": 1.0,
+  "score": 1.0,
+  "predicted_findings": [
+    "fasting_insulin:high",
+    "hba1c:high",
+    "hdl_c:low",
+    "hemoglobin:low"
+  ],
+  "expected_findings": [
+    "fasting_insulin:high",
+    "hba1c:high",
+    "hdl_c:low",
+    "hemoglobin:low"
+  ],
+  "predicted_tests": [
+    "alt",
+    "ast",
+    "fasting_glucose",
+    "fasting_insulin",
+    "hba1c",
+    "hdl_c",
+    "triglycerides"
+  ],
+  "expected_tests": [
+    "alt",
+    "ast",
+    "fasting_glucose",
+    "fasting_insulin",
+    "hba1c",
+    "hdl_c",
+    "triglycerides"
+  ],
+  "predicted_hypotheses": [
+    "Possible insulin resistance phenotype"
+  ],
+  "expected_hypotheses": [
+    "Possible insulin resistance phenotype"
+  ]
+}

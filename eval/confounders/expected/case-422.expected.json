@@ -1,0 +1,14 @@
+{
+  "id": "case-422",
+  "required_findings": [
+    "free_testosterone:low",
+    "fsh:low",
+    "lh:low",
+    "total_testosterone:low"
+  ],
+  "required_tests_any_order": [],
+  "urgent_flag_expected": false,
+  "hypotheses_should_include": [],
+  "confounder": "sleep-deprivation",
+  "notes": "downweight metabolic/hormonal interpretation due to short sleep"
+}

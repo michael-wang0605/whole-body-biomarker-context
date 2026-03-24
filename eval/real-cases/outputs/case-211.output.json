@@ -1,0 +1,62 @@
+{
+  "context_completeness": {
+    "provided_labs": 10,
+    "provided_symptoms": 1,
+    "has_lifestyle": false,
+    "has_medications": false,
+    "has_history": false
+  },
+  "system_observations": {
+    "metabolic": [
+      "triglycerides is low (0.05727)"
+    ],
+    "cardiovascular": [
+      "triglycerides is low (0.05727)",
+      "ldl_c is low (0.187066)"
+    ],
+    "liver_kidney": [
+      "ast is high (0.954825)"
+    ],
+    "inflammation_immune": [
+      "hs_crp is low (0.005267)"
+    ]
+  },
+  "key_findings": [
+    {
+      "marker": "triglycerides",
+      "status": "low",
+      "value": 0.05727,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "ldl_c",
+      "status": "low",
+      "value": 0.187066,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "ast",
+      "status": "high",
+      "value": 0.954825,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hs_crp",
+      "status": "low",
+      "value": 0.005267,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    }
+  ],
+  "hypotheses": [],
+  "recommended_tests": [],
+  "evidence_queries": [],
+  "safety": {
+    "urgent_clinical_review_recommended": false,
+    "matched_red_flags": [],
+    "note": "Educational decision-support only. Not a diagnosis."
+  }
+}

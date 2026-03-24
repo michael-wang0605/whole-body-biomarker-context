@@ -1,0 +1,14 @@
+{
+  "id": "case-001",
+  "meta": {"age_band": "18-25", "sex": "male", "deidentified": true},
+  "symptoms": ["fatigue", "brain fog"],
+  "lifestyle": {"sleep_hours": 6, "training_load": "moderate", "diet_pattern": "high refined carbs"},
+  "labs": [
+    {"marker": "fasting_insulin", "value": 18, "unit": "uIU/mL", "reference": {"low": 2, "high": 12}},
+    {"marker": "triglycerides", "value": 220, "unit": "mg/dL", "reference": {"low": 0, "high": 150}},
+    {"marker": "hdl_c", "value": 34, "unit": "mg/dL", "reference": {"low": 40, "high": 100}},
+    {"marker": "hba1c", "value": 5.9, "unit": "%", "reference": {"low": 4.0, "high": 5.6}},
+    {"marker": "ldl_c", "value": 168, "unit": "mg/dL", "reference": {"low": 0, "high": 130}},
+    {"marker": "apob", "value": 126, "unit": "mg/dL", "reference": {"low": 0, "high": 90}}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "case-221",
+  "required_findings": [
+    "ast:low",
+    "creatinine:low",
+    "ldl_c:low"
+  ],
+  "required_tests_any_order": [],
+  "urgent_flag_expected": false,
+  "hypotheses_should_include": [],
+  "notes": "Auto-labeled strict precision mode from normalized public dataset"
+}

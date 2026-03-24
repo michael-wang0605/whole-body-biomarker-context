@@ -1,0 +1,77 @@
+{
+  "context_completeness": {
+    "provided_labs": 10,
+    "provided_symptoms": 1,
+    "has_lifestyle": false,
+    "has_medications": false,
+    "has_history": false
+  },
+  "system_observations": {
+    "metabolic": [
+      "triglycerides is high (0.993278)",
+      "hba1c is high (0.932629)",
+      "hdl_c is high (0.80007)"
+    ],
+    "cardiovascular": [
+      "triglycerides is high (0.993278)",
+      "hdl_c is high (0.80007)"
+    ],
+    "liver_kidney": [
+      "alt is high (0.952936)",
+      "ast is high (0.832549)",
+      "creatinine is high (0.880088)"
+    ]
+  },
+  "key_findings": [
+    {
+      "marker": "triglycerides",
+      "status": "high",
+      "value": 0.993278,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hba1c",
+      "status": "high",
+      "value": 0.932629,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hdl_c",
+      "status": "high",
+      "value": 0.80007,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "alt",
+      "status": "high",
+      "value": 0.952936,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "ast",
+      "status": "high",
+      "value": 0.832549,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "creatinine",
+      "status": "high",
+      "value": 0.880088,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    }
+  ],
+  "hypotheses": [],
+  "recommended_tests": [],
+  "evidence_queries": [],
+  "safety": {
+    "urgent_clinical_review_recommended": false,
+    "matched_red_flags": [],
+    "note": "Educational decision-support only. Not a diagnosis."
+  }
+}

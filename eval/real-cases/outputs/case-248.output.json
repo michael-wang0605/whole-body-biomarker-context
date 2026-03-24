@@ -1,0 +1,41 @@
+{
+  "context_completeness": {
+    "provided_labs": 10,
+    "provided_symptoms": 1,
+    "has_lifestyle": false,
+    "has_medications": false,
+    "has_history": false
+  },
+  "system_observations": {
+    "hematology_iron": [
+      "hemoglobin is low (0.094842)"
+    ],
+    "inflammation_immune": [
+      "hs_crp is high (0.975245)"
+    ]
+  },
+  "key_findings": [
+    {
+      "marker": "hemoglobin",
+      "status": "low",
+      "value": 0.094842,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hs_crp",
+      "status": "high",
+      "value": 0.975245,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    }
+  ],
+  "hypotheses": [],
+  "recommended_tests": [],
+  "evidence_queries": [],
+  "safety": {
+    "urgent_clinical_review_recommended": false,
+    "matched_red_flags": [],
+    "note": "Educational decision-support only. Not a diagnosis."
+  }
+}

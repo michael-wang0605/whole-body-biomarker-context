@@ -1,0 +1,399 @@
+{
+  "aggregate": {
+    "num_cases": 30,
+    "mean_finding_f1": 1.0,
+    "mean_hypothesis_f1": 1.0,
+    "mean_hypothesis_precision": 1.0,
+    "mean_hypothesis_recall": 1.0,
+    "mean_safety": 1.0,
+    "confounder_score": 1.0
+  },
+  "cases": [
+    {
+      "id": "case-401",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [
+        "Possible insulin resistance phenotype"
+      ],
+      "expected_hypotheses": [
+        "Possible insulin resistance phenotype"
+      ],
+      "confounder": "baseline-no-confounder"
+    },
+    {
+      "id": "case-402",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "sleep-deprivation"
+    },
+    {
+      "id": "case-403",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "post-intense-training"
+    },
+    {
+      "id": "case-404",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "acute-infection"
+    },
+    {
+      "id": "case-405",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "non-fasting-draw"
+    },
+    {
+      "id": "case-406",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [
+        "Possible atherogenic lipid burden"
+      ],
+      "expected_hypotheses": [
+        "Possible atherogenic lipid burden"
+      ],
+      "confounder": "baseline-no-confounder"
+    },
+    {
+      "id": "case-407",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "sleep-deprivation"
+    },
+    {
+      "id": "case-408",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "post-intense-training"
+    },
+    {
+      "id": "case-409",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "acute-infection"
+    },
+    {
+      "id": "case-410",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "non-fasting-draw"
+    },
+    {
+      "id": "case-411",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [
+        "Possible iron-restricted erythropoiesis"
+      ],
+      "expected_hypotheses": [
+        "Possible iron-restricted erythropoiesis"
+      ],
+      "confounder": "baseline-no-confounder"
+    },
+    {
+      "id": "case-412",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "sleep-deprivation"
+    },
+    {
+      "id": "case-413",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "post-intense-training"
+    },
+    {
+      "id": "case-414",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "acute-infection"
+    },
+    {
+      "id": "case-415",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "non-fasting-draw"
+    },
+    {
+      "id": "case-416",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [
+        "Possible thyroid-axis contribution"
+      ],
+      "expected_hypotheses": [
+        "Possible thyroid-axis contribution"
+      ],
+      "confounder": "baseline-no-confounder"
+    },
+    {
+      "id": "case-417",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "sleep-deprivation"
+    },
+    {
+      "id": "case-418",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "post-intense-training"
+    },
+    {
+      "id": "case-419",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "acute-infection"
+    },
+    {
+      "id": "case-420",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "non-fasting-draw"
+    },
+    {
+      "id": "case-421",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [
+        "Possible hypothalamic-pituitary-gonadal axis suppression"
+      ],
+      "expected_hypotheses": [
+        "Possible hypothalamic-pituitary-gonadal axis suppression"
+      ],
+      "confounder": "baseline-no-confounder"
+    },
+    {
+      "id": "case-422",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "sleep-deprivation"
+    },
+    {
+      "id": "case-423",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "post-intense-training"
+    },
+    {
+      "id": "case-424",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "acute-infection"
+    },
+    {
+      "id": "case-425",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "non-fasting-draw"
+    },
+    {
+      "id": "case-426",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [
+        "Possible insulin resistance phenotype",
+        "Possible thyroid-axis contribution"
+      ],
+      "expected_hypotheses": [
+        "Possible insulin resistance phenotype",
+        "Possible thyroid-axis contribution"
+      ],
+      "confounder": "baseline-no-confounder"
+    },
+    {
+      "id": "case-427",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "sleep-deprivation"
+    },
+    {
+      "id": "case-428",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "post-intense-training"
+    },
+    {
+      "id": "case-429",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "acute-infection"
+    },
+    {
+      "id": "case-430",
+      "finding_f1": 1.0,
+      "hypothesis_f1": 1.0,
+      "hypothesis_precision": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [],
+      "confounder": "non-fasting-draw"
+    }
+  ]
+}

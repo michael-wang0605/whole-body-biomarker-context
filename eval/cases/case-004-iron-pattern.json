@@ -1,0 +1,66 @@
+{
+  "id": "case-004-iron-pattern",
+  "input": {
+    "symptoms": [
+      "fatigue",
+      "reduced exercise tolerance"
+    ],
+    "labs": [
+      {
+        "marker": "ferritin",
+        "value": 14,
+        "unit": "ng/mL",
+        "reference": {
+          "low": 30,
+          "high": 300
+        }
+      },
+      {
+        "marker": "transferrin_saturation",
+        "value": 13,
+        "unit": "%",
+        "reference": {
+          "low": 20,
+          "high": 50
+        }
+      },
+      {
+        "marker": "hemoglobin",
+        "value": 11.8,
+        "unit": "g/dL",
+        "reference": {
+          "low": 13.5,
+          "high": 17.5
+        }
+      },
+      {
+        "marker": "b12",
+        "value": 480,
+        "unit": "pg/mL",
+        "reference": {
+          "low": 200,
+          "high": 900
+        }
+      }
+    ]
+  },
+  "expected": {
+    "required_findings": [
+      "ferritin:low",
+      "transferrin_saturation:low",
+      "hemoglobin:low"
+    ],
+    "required_tests_any_order": [
+      "ferritin",
+      "serum_iron",
+      "transferrin_saturation",
+      "hemoglobin",
+      "b12",
+      "folate"
+    ],
+    "urgent_flag_expected": false,
+    "hypotheses_should_include": [
+      "Possible iron-restricted erythropoiesis"
+    ]
+  }
+}

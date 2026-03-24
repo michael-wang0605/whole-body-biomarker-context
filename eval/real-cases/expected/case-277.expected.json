@@ -1,0 +1,13 @@
+{
+  "id": "case-277",
+  "required_findings": [
+    "ast:low",
+    "hba1c:high",
+    "hemoglobin:low",
+    "hs_crp:high"
+  ],
+  "required_tests_any_order": [],
+  "urgent_flag_expected": false,
+  "hypotheses_should_include": [],
+  "notes": "Auto-labeled strict precision mode from normalized public dataset"
+}

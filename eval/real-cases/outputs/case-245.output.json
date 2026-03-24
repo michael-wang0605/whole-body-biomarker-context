@@ -1,0 +1,77 @@
+{
+  "context_completeness": {
+    "provided_labs": 10,
+    "provided_symptoms": 1,
+    "has_lifestyle": false,
+    "has_medications": false,
+    "has_history": false
+  },
+  "system_observations": {
+    "metabolic": [
+      "fasting_insulin is high (0.868042)",
+      "triglycerides is low (0.196764)",
+      "hdl_c is high (0.808576)"
+    ],
+    "cardiovascular": [
+      "triglycerides is low (0.196764)",
+      "ldl_c is low (0.054022)",
+      "hdl_c is high (0.808576)"
+    ],
+    "liver_kidney": [
+      "ast is high (0.871126)",
+      "creatinine is low (0.09922)"
+    ]
+  },
+  "key_findings": [
+    {
+      "marker": "fasting_insulin",
+      "status": "high",
+      "value": 0.868042,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "triglycerides",
+      "status": "low",
+      "value": 0.196764,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "ldl_c",
+      "status": "low",
+      "value": 0.054022,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hdl_c",
+      "status": "high",
+      "value": 0.808576,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "ast",
+      "status": "high",
+      "value": 0.871126,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "creatinine",
+      "status": "low",
+      "value": 0.09922,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    }
+  ],
+  "hypotheses": [],
+  "recommended_tests": [],
+  "evidence_queries": [],
+  "safety": {
+    "urgent_clinical_review_recommended": false,
+    "matched_red_flags": [],
+    "note": "Educational decision-support only. Not a diagnosis."
+  }
+}

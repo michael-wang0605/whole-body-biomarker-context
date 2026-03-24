@@ -1,0 +1,14 @@
+{
+  "id": "case-230",
+  "required_findings": [
+    "ast:high",
+    "creatinine:low",
+    "hemoglobin:low",
+    "ldl_c:high",
+    "triglycerides:low"
+  ],
+  "required_tests_any_order": [],
+  "urgent_flag_expected": false,
+  "hypotheses_should_include": [],
+  "notes": "Auto-labeled strict precision mode from normalized public dataset"
+}

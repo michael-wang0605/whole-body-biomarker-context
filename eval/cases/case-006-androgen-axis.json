@@ -1,0 +1,68 @@
+{
+  "id": "case-006-androgen-axis",
+  "input": {
+    "symptoms": [
+      "low energy",
+      "low libido"
+    ],
+    "labs": [
+      {
+        "marker": "total_testosterone",
+        "value": 260,
+        "unit": "ng/dL",
+        "reference": {
+          "low": 300,
+          "high": 1000
+        }
+      },
+      {
+        "marker": "free_testosterone",
+        "value": 6.5,
+        "unit": "ng/dL",
+        "reference": {
+          "low": 9.0,
+          "high": 30.0
+        }
+      },
+      {
+        "marker": "lh",
+        "value": 1.2,
+        "unit": "IU/L",
+        "reference": {
+          "low": 1.8,
+          "high": 8.6
+        }
+      },
+      {
+        "marker": "fsh",
+        "value": 1.3,
+        "unit": "IU/L",
+        "reference": {
+          "low": 1.5,
+          "high": 12.4
+        }
+      }
+    ]
+  },
+  "expected": {
+    "required_findings": [
+      "total_testosterone:low",
+      "free_testosterone:low",
+      "lh:low",
+      "fsh:low"
+    ],
+    "required_tests_any_order": [
+      "total_testosterone",
+      "free_testosterone",
+      "lh",
+      "fsh",
+      "shbg",
+      "prolactin",
+      "estradiol"
+    ],
+    "urgent_flag_expected": false,
+    "hypotheses_should_include": [
+      "Possible hypothalamic-pituitary-gonadal axis suppression"
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "case-428",
+  "symptoms": [
+    "fatigue"
+  ],
+  "lifestyle": {
+    "sleep_hours": 7,
+    "training_load": "very high",
+    "draw_timing": "<24h after hard training"
+  },
+  "history": {
+    "recent_illness": false
+  },
+  "labs": [
+    {
+      "marker": "fasting_insulin",
+      "value": 16,
+      "reference": {
+        "low": 2,
+        "high": 12
+      }
+    },
+    {
+      "marker": "triglycerides",
+      "value": 180,
+      "reference": {
+        "low": 0,
+        "high": 150
+      }
+    },
+    {
+      "marker": "hdl_c",
+      "value": 36,
+      "reference": {
+        "low": 40,
+        "high": 100
+      }
+    },
+    {
+      "marker": "hba1c",
+      "value": 5.8,
+      "reference": {
+        "low": 4,
+        "high": 5.6
+      }
+    },
+    {
+      "marker": "tsh",
+      "value": 5.2,
+      "reference": {
+        "low": 0.4,
+        "high": 4.5
+      }
+    },
+    {
+      "marker": "free_t4",
+      "value": 0.75,
+      "reference": {
+        "low": 0.8,
+        "high": 1.8
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "context_completeness": {
+    "provided_labs": 10,
+    "provided_symptoms": 1,
+    "has_lifestyle": false,
+    "has_medications": false,
+    "has_history": false
+  },
+  "system_observations": {
+    "metabolic": [
+      "triglycerides is high (0.88076)",
+      "hdl_c is high (0.901982)"
+    ],
+    "cardiovascular": [
+      "triglycerides is high (0.88076)",
+      "hdl_c is high (0.901982)"
+    ],
+    "liver_kidney": [
+      "alt is low (0.079167)"
+    ],
+    "hematology_iron": [
+      "hemoglobin is high (0.837549)"
+    ]
+  },
+  "key_findings": [
+    {
+      "marker": "triglycerides",
+      "status": "high",
+      "value": 0.88076,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hdl_c",
+      "status": "high",
+      "value": 0.901982,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "alt",
+      "status": "low",
+      "value": 0.079167,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hemoglobin",
+      "status": "high",
+      "value": 0.837549,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    }
+  ],
+  "hypotheses": [],
+  "recommended_tests": [],
+  "evidence_queries": [],
+  "safety": {
+    "urgent_clinical_review_recommended": false,
+    "matched_red_flags": [],
+    "note": "Educational decision-support only. Not a diagnosis."
+  }
+}

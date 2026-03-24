@@ -1,0 +1,31 @@
+{
+  "id": "case-407",
+  "symptoms": [
+    "fatigue"
+  ],
+  "lifestyle": {
+    "sleep_hours": 4,
+    "training_load": "moderate"
+  },
+  "history": {
+    "recent_illness": false
+  },
+  "labs": [
+    {
+      "marker": "ldl_c",
+      "value": 175,
+      "reference": {
+        "low": 0,
+        "high": 130
+      }
+    },
+    {
+      "marker": "apob",
+      "value": 118,
+      "reference": {
+        "low": 0,
+        "high": 90
+      }
+    }
+  ]
+}

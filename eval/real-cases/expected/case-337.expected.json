@@ -1,0 +1,11 @@
+{
+  "id": "case-337",
+  "required_findings": [
+    "creatinine:low",
+    "hemoglobin:high"
+  ],
+  "required_tests_any_order": [],
+  "urgent_flag_expected": false,
+  "hypotheses_should_include": [],
+  "notes": "Cross-dataset check with limited markers"
+}

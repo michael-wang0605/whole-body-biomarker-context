@@ -1,0 +1,78 @@
+{
+  "context_completeness": {
+    "provided_labs": 10,
+    "provided_symptoms": 1,
+    "has_lifestyle": false,
+    "has_medications": false,
+    "has_history": false
+  },
+  "system_observations": {
+    "metabolic": [
+      "hba1c is low (0.034936)",
+      "hdl_c is low (0.149684)"
+    ],
+    "cardiovascular": [
+      "ldl_c is high (0.847549)",
+      "hdl_c is low (0.149684)"
+    ],
+    "liver_kidney": [
+      "ast is high (0.875359)",
+      "creatinine is high (0.91867)"
+    ],
+    "hematology_iron": [
+      "hemoglobin is high (0.898481)"
+    ]
+  },
+  "key_findings": [
+    {
+      "marker": "hba1c",
+      "status": "low",
+      "value": 0.034936,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "ldl_c",
+      "status": "high",
+      "value": 0.847549,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hdl_c",
+      "status": "low",
+      "value": 0.149684,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "ast",
+      "status": "high",
+      "value": 0.875359,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hemoglobin",
+      "status": "high",
+      "value": 0.898481,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "creatinine",
+      "status": "high",
+      "value": 0.91867,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    }
+  ],
+  "hypotheses": [],
+  "recommended_tests": [],
+  "evidence_queries": [],
+  "safety": {
+    "urgent_clinical_review_recommended": false,
+    "matched_red_flags": [],
+    "note": "Educational decision-support only. Not a diagnosis."
+  }
+}

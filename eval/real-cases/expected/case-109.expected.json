@@ -1,0 +1,11 @@
+{
+  "id": "case-109",
+  "required_findings": [
+    "hs_crp:high",
+    "triglycerides:high"
+  ],
+  "required_tests_any_order": [],
+  "urgent_flag_expected": false,
+  "hypotheses_should_include": [],
+  "notes": "Auto-labeled from normalized public dataset for pipeline testing only"
+}

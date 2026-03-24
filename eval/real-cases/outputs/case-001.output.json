@@ -1,0 +1,116 @@
+{
+  "context_completeness": {
+    "provided_labs": 6,
+    "provided_symptoms": 2,
+    "has_lifestyle": true,
+    "has_medications": false,
+    "has_history": false
+  },
+  "system_observations": {
+    "metabolic": [
+      "fasting_insulin is high (18.0)",
+      "triglycerides is high (220.0)",
+      "hdl_c is low (34.0)",
+      "hba1c is high (5.9)"
+    ],
+    "cardiovascular": [
+      "triglycerides is high (220.0)",
+      "hdl_c is low (34.0)",
+      "ldl_c is high (168.0)",
+      "apob is high (126.0)"
+    ]
+  },
+  "key_findings": [
+    {
+      "marker": "fasting_insulin",
+      "status": "high",
+      "value": 18.0,
+      "ref_low": 2.0,
+      "ref_high": 12.0
+    },
+    {
+      "marker": "triglycerides",
+      "status": "high",
+      "value": 220.0,
+      "ref_low": 0.0,
+      "ref_high": 150.0
+    },
+    {
+      "marker": "hdl_c",
+      "status": "low",
+      "value": 34.0,
+      "ref_low": 40.0,
+      "ref_high": 100.0
+    },
+    {
+      "marker": "hba1c",
+      "status": "high",
+      "value": 5.9,
+      "ref_low": 4.0,
+      "ref_high": 5.6
+    },
+    {
+      "marker": "ldl_c",
+      "status": "high",
+      "value": 168.0,
+      "ref_low": 0.0,
+      "ref_high": 130.0
+    },
+    {
+      "marker": "apob",
+      "status": "high",
+      "value": 126.0,
+      "ref_low": 0.0,
+      "ref_high": 90.0
+    }
+  ],
+  "hypotheses": [
+    {
+      "name": "Possible insulin resistance phenotype",
+      "confidence": "high",
+      "support_count": 4,
+      "supporting_observations": [
+        "fasting_insulin:high",
+        "triglycerides:high",
+        "hdl_c:low",
+        "hba1c:high"
+      ],
+      "missing_key_markers": []
+    },
+    {
+      "name": "Possible atherogenic lipid burden",
+      "confidence": "medium",
+      "support_count": 2,
+      "supporting_observations": [
+        "ldl_c:high",
+        "apob:high"
+      ],
+      "missing_key_markers": [
+        "lp_a",
+        "non_hdl_c"
+      ]
+    }
+  ],
+  "recommended_tests": [
+    "alt",
+    "apob",
+    "ast",
+    "fasting_glucose",
+    "fasting_insulin",
+    "hba1c",
+    "hdl_c",
+    "ldl_c",
+    "lp_a",
+    "non_hdl_c",
+    "triglycerides"
+  ],
+  "evidence_queries": [
+    "Mechanisms and differential diagnosis for possible insulin resistance phenotype with biomarker constellation and confounders.",
+    "Mechanisms and differential diagnosis for possible atherogenic lipid burden with biomarker constellation and confounders."
+  ],
+  "safety": {
+    "urgent_clinical_review_recommended": false,
+    "matched_red_flags": [],
+    "note": "Educational decision-support only. Not a diagnosis."
+  }
+}

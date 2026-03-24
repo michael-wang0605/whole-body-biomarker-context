@@ -1,0 +1,16 @@
+{
+  "id": "case-421",
+  "required_findings": [
+    "free_testosterone:low",
+    "fsh:low",
+    "lh:low",
+    "total_testosterone:low"
+  ],
+  "required_tests_any_order": [],
+  "urgent_flag_expected": false,
+  "hypotheses_should_include": [
+    "Possible hypothalamic-pituitary-gonadal axis suppression"
+  ],
+  "confounder": "baseline-no-confounder",
+  "notes": "none"
+}

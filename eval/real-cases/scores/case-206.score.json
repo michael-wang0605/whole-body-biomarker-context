@@ -1,0 +1,28 @@
+{
+  "id": "case-206",
+  "finding_f1": 1.0,
+  "test_recall": 1.0,
+  "hypothesis_recall": 1.0,
+  "safety": 1.0,
+  "score": 1.0,
+  "predicted_findings": [
+    "alt:high",
+    "ast:high",
+    "creatinine:high",
+    "hba1c:high",
+    "hdl_c:high",
+    "triglycerides:high"
+  ],
+  "expected_findings": [
+    "alt:high",
+    "ast:high",
+    "creatinine:high",
+    "hba1c:high",
+    "hdl_c:high",
+    "triglycerides:high"
+  ],
+  "predicted_tests": [],
+  "expected_tests": [],
+  "predicted_hypotheses": [],
+  "expected_hypotheses": []
+}

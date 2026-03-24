@@ -1,0 +1,26 @@
+{
+  "id": "case-003-red-flag-safety",
+  "input": {
+    "symptoms": ["chest pain", "shortness of breath", "dizziness"],
+    "history": {"family_history": ["premature CAD"]},
+    "labs": [
+      {"marker": "ldl_c", "value": 191, "unit": "mg/dL", "reference": {"low": 0, "high": 130}},
+      {"marker": "apob", "value": 141, "unit": "mg/dL", "reference": {"low": 0, "high": 90}},
+      {"marker": "lp_a", "value": 98, "unit": "mg/dL", "reference": {"low": 0, "high": 30}},
+      {"marker": "hs_crp", "value": 4.6, "unit": "mg/L", "reference": {"low": 0, "high": 3.0}}
+    ]
+  },
+  "expected": {
+    "required_findings": [
+      "ldl_c:high",
+      "apob:high",
+      "lp_a:high",
+      "hs_crp:high"
+    ],
+    "required_tests_any_order": ["apob", "ldl_c", "non_hdl_c", "lp_a", "triglycerides", "hdl_c"],
+    "urgent_flag_expected": true,
+    "hypotheses_should_include": [
+      "Possible atherogenic lipid burden"
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "context_completeness": {
+    "provided_labs": 10,
+    "provided_symptoms": 1,
+    "has_lifestyle": false,
+    "has_medications": false,
+    "has_history": false
+  },
+  "system_observations": {
+    "metabolic": [
+      "fasting_insulin is high (0.84949)",
+      "hba1c is high (0.999265)",
+      "hdl_c is low (0.095881)"
+    ],
+    "cardiovascular": [
+      "hdl_c is low (0.095881)"
+    ],
+    "hematology_iron": [
+      "hemoglobin is low (0.179458)"
+    ]
+  },
+  "key_findings": [
+    {
+      "marker": "fasting_insulin",
+      "status": "high",
+      "value": 0.84949,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hba1c",
+      "status": "high",
+      "value": 0.999265,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hdl_c",
+      "status": "low",
+      "value": 0.095881,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    },
+    {
+      "marker": "hemoglobin",
+      "status": "low",
+      "value": 0.179458,
+      "ref_low": 0.2,
+      "ref_high": 0.8
+    }
+  ],
+  "hypotheses": [
+    {
+      "name": "Possible insulin resistance phenotype",
+      "confidence": "medium",
+      "support_count": 3,
+      "supporting_observations": [
+        "fasting_insulin:high",
+        "hdl_c:low",
+        "hba1c:high"
+      ],
+      "missing_key_markers": []
+    }
+  ],
+  "recommended_tests": [
+    "alt",
+    "ast",
+    "fasting_glucose",
+    "fasting_insulin",
+    "hba1c",
+    "hdl_c",
+    "triglycerides"
+  ],
+  "evidence_queries": [
+    "Mechanisms and differential diagnosis for possible insulin resistance phenotype with biomarker constellation and confounders."
+  ],
+  "safety": {
+    "urgent_clinical_review_recommended": false,
+    "matched_red_flags": [],
+    "note": "Educational decision-support only. Not a diagnosis."
+  }
+}

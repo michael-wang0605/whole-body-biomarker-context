@@ -1,0 +1,28 @@
+{
+  "id": "case-101",
+  "required_findings": [
+    "alt:low",
+    "creatinine:high",
+    "fasting_insulin:low",
+    "hba1c:high",
+    "hemoglobin:low",
+    "triglycerides:high"
+  ],
+  "required_tests_any_order": [
+    "fasting_glucose",
+    "fasting_insulin",
+    "ferritin",
+    "hba1c",
+    "hdl_c",
+    "hemoglobin",
+    "serum_iron",
+    "transferrin_saturation",
+    "triglycerides"
+  ],
+  "urgent_flag_expected": false,
+  "hypotheses_should_include": [
+    "Possible insulin resistance phenotype",
+    "Possible iron-restricted erythropoiesis"
+  ],
+  "notes": "Auto-labeled from normalized public dataset for pipeline testing only"
+}

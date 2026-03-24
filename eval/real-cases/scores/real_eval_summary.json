@@ -1,0 +1,3767 @@
+{
+  "aggregate": {
+    "num_cases": 161,
+    "mean_finding_f1": 1.0,
+    "mean_test_recall": 0.9752,
+    "mean_hypothesis_recall": 0.9752,
+    "mean_safety": 1.0,
+    "health_score": 0.9901
+  },
+  "cases": [
+    {
+      "id": "case-001",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "apob:high",
+        "fasting_insulin:high",
+        "hba1c:high",
+        "hdl_c:low",
+        "ldl_c:high",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "apob:high",
+        "fasting_insulin:high",
+        "hba1c:high",
+        "hdl_c:low",
+        "ldl_c:high",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [
+        "alt",
+        "apob",
+        "ast",
+        "fasting_glucose",
+        "fasting_insulin",
+        "hba1c",
+        "hdl_c",
+        "ldl_c",
+        "lp_a",
+        "non_hdl_c",
+        "triglycerides"
+      ],
+      "expected_tests": [
+        "apob",
+        "fasting_glucose",
+        "fasting_insulin",
+        "hba1c",
+        "hdl_c",
+        "triglycerides"
+      ],
+      "predicted_hypotheses": [
+        "Possible atherogenic lipid burden",
+        "Possible insulin resistance phenotype"
+      ],
+      "expected_hypotheses": [
+        "Possible atherogenic lipid burden",
+        "Possible insulin resistance phenotype"
+      ]
+    },
+    {
+      "id": "case-101",
+      "finding_f1": 1.0,
+      "test_recall": 0.0,
+      "hypothesis_recall": 0.0,
+      "safety": 1.0,
+      "score": 0.6,
+      "predicted_findings": [
+        "alt:low",
+        "creatinine:high",
+        "fasting_insulin:low",
+        "hba1c:high",
+        "hemoglobin:low",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "creatinine:high",
+        "fasting_insulin:low",
+        "hba1c:high",
+        "hemoglobin:low",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [
+        "fasting_glucose",
+        "fasting_insulin",
+        "ferritin",
+        "hba1c",
+        "hdl_c",
+        "hemoglobin",
+        "serum_iron",
+        "transferrin_saturation",
+        "triglycerides"
+      ],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [
+        "Possible insulin resistance phenotype",
+        "Possible iron-restricted erythropoiesis"
+      ]
+    },
+    {
+      "id": "case-102",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:high",
+        "fasting_insulin:high"
+      ],
+      "expected_findings": [
+        "ast:high",
+        "fasting_insulin:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-103",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "ast:low",
+        "fasting_insulin:high",
+        "hba1c:low",
+        "hs_crp:low",
+        "ldl_c:low"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "ast:low",
+        "fasting_insulin:high",
+        "hba1c:low",
+        "hs_crp:low",
+        "ldl_c:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-104",
+      "finding_f1": 1.0,
+      "test_recall": 0.0,
+      "hypothesis_recall": 0.0,
+      "safety": 1.0,
+      "score": 0.6,
+      "predicted_findings": [
+        "hemoglobin:low",
+        "ldl_c:low"
+      ],
+      "expected_findings": [
+        "hemoglobin:low",
+        "ldl_c:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [
+        "ferritin",
+        "hemoglobin",
+        "serum_iron",
+        "transferrin_saturation"
+      ],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [
+        "Possible iron-restricted erythropoiesis"
+      ]
+    },
+    {
+      "id": "case-105",
+      "finding_f1": 1.0,
+      "test_recall": 0.0,
+      "hypothesis_recall": 0.0,
+      "safety": 1.0,
+      "score": 0.6,
+      "predicted_findings": [
+        "hba1c:low",
+        "hdl_c:high",
+        "hemoglobin:low",
+        "ldl_c:high"
+      ],
+      "expected_findings": [
+        "hba1c:low",
+        "hdl_c:high",
+        "hemoglobin:low",
+        "ldl_c:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [
+        "apob",
+        "ferritin",
+        "hdl_c",
+        "hemoglobin",
+        "ldl_c",
+        "non_hdl_c",
+        "serum_iron",
+        "transferrin_saturation",
+        "triglycerides"
+      ],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [
+        "Possible atherogenic lipid burden",
+        "Possible iron-restricted erythropoiesis"
+      ]
+    },
+    {
+      "id": "case-106",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "hba1c:low",
+        "ldl_c:low",
+        "triglycerides:low"
+      ],
+      "expected_findings": [
+        "hba1c:low",
+        "ldl_c:low",
+        "triglycerides:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-107",
+      "finding_f1": 1.0,
+      "test_recall": 0.0,
+      "hypothesis_recall": 0.0,
+      "safety": 1.0,
+      "score": 0.6,
+      "predicted_findings": [
+        "alt:low",
+        "ast:high",
+        "hemoglobin:low",
+        "hs_crp:high"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "ast:high",
+        "hemoglobin:low",
+        "hs_crp:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [
+        "ferritin",
+        "hemoglobin",
+        "serum_iron",
+        "transferrin_saturation"
+      ],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": [
+        "Possible iron-restricted erythropoiesis"
+      ]
+    },
+    {
+      "id": "case-108",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:low",
+        "fasting_insulin:low",
+        "hemoglobin:high",
+        "hs_crp:high"
+      ],
+      "expected_findings": [
+        "ast:low",
+        "fasting_insulin:low",
+        "hemoglobin:high",
+        "hs_crp:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-109",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "hs_crp:high",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "hs_crp:high",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-110",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "ast:low",
+        "fasting_insulin:high",
+        "hba1c:high",
+        "hemoglobin:high",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "ast:low",
+        "fasting_insulin:high",
+        "hba1c:high",
+        "hemoglobin:high",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [
+        "alt",
+        "ast",
+        "fasting_glucose",
+        "fasting_insulin",
+        "hba1c",
+        "hdl_c",
+        "triglycerides"
+      ],
+      "expected_tests": [
+        "fasting_glucose",
+        "fasting_insulin",
+        "hba1c",
+        "hdl_c",
+        "triglycerides"
+      ],
+      "predicted_hypotheses": [
+        "Possible insulin resistance phenotype"
+      ],
+      "expected_hypotheses": [
+        "Possible insulin resistance phenotype"
+      ]
+    },
+    {
+      "id": "case-201",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:high",
+        "ast:high",
+        "creatinine:high",
+        "hba1c:high",
+        "hs_crp:low",
+        "ldl_c:low",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "alt:high",
+        "ast:high",
+        "creatinine:high",
+        "hba1c:high",
+        "hs_crp:low",
+        "ldl_c:low",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-202",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "creatinine:low",
+        "hdl_c:low",
+        "hemoglobin:low",
+        "triglycerides:low"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "creatinine:low",
+        "hdl_c:low",
+        "hemoglobin:low",
+        "triglycerides:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-203",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:high",
+        "creatinine:high",
+        "hs_crp:low"
+      ],
+      "expected_findings": [
+        "ast:high",
+        "creatinine:high",
+        "hs_crp:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-204",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:high",
+        "fasting_insulin:low",
+        "hba1c:high",
+        "ldl_c:low"
+      ],
+      "expected_findings": [
+        "ast:high",
+        "fasting_insulin:low",
+        "hba1c:high",
+        "ldl_c:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-205",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:high",
+        "creatinine:low",
+        "fasting_insulin:high",
+        "triglycerides:low"
+      ],
+      "expected_findings": [
+        "alt:high",
+        "creatinine:low",
+        "fasting_insulin:high",
+        "triglycerides:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-206",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:high",
+        "ast:high",
+        "creatinine:high",
+        "hba1c:high",
+        "hdl_c:high",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "alt:high",
+        "ast:high",
+        "creatinine:high",
+        "hba1c:high",
+        "hdl_c:high",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-207",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low",
+        "hba1c:low",
+        "hs_crp:high"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low",
+        "hba1c:low",
+        "hs_crp:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-208",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low",
+        "hba1c:low",
+        "hdl_c:high"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low",
+        "hba1c:low",
+        "hdl_c:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-209",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:low",
+        "creatinine:high",
+        "fasting_insulin:high",
+        "hba1c:high",
+        "hdl_c:low",
+        "hs_crp:low",
+        "ldl_c:high",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "ast:low",
+        "creatinine:high",
+        "fasting_insulin:high",
+        "hba1c:high",
+        "hdl_c:low",
+        "hs_crp:low",
+        "ldl_c:high",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [
+        "alt",
+        "ast",
+        "fasting_glucose",
+        "fasting_insulin",
+        "hba1c",
+        "hdl_c",
+        "triglycerides"
+      ],
+      "expected_tests": [
+        "alt",
+        "ast",
+        "fasting_glucose",
+        "fasting_insulin",
+        "hba1c",
+        "hdl_c",
+        "triglycerides"
+      ],
+      "predicted_hypotheses": [
+        "Possible insulin resistance phenotype"
+      ],
+      "expected_hypotheses": [
+        "Possible insulin resistance phenotype"
+      ]
+    },
+    {
+      "id": "case-210",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:high",
+        "fasting_insulin:low",
+        "hba1c:high",
+        "ldl_c:low"
+      ],
+      "expected_findings": [
+        "ast:high",
+        "fasting_insulin:low",
+        "hba1c:high",
+        "ldl_c:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-211",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:high",
+        "hs_crp:low",
+        "ldl_c:low",
+        "triglycerides:low"
+      ],
+      "expected_findings": [
+        "ast:high",
+        "hs_crp:low",
+        "ldl_c:low",
+        "triglycerides:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-212",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "ldl_c:low"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "ldl_c:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-213",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:high",
+        "hemoglobin:high"
+      ],
+      "expected_findings": [
+        "ast:high",
+        "hemoglobin:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-214",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:high",
+        "hemoglobin:low",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "fasting_insulin:high",
+        "hemoglobin:low",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-215",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:high",
+        "ast:low",
+        "fasting_insulin:high",
+        "hba1c:high",
+        "hdl_c:high",
+        "hemoglobin:high",
+        "hs_crp:low"
+      ],
+      "expected_findings": [
+        "alt:high",
+        "ast:low",
+        "fasting_insulin:high",
+        "hba1c:high",
+        "hdl_c:high",
+        "hemoglobin:high",
+        "hs_crp:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-216",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "ast:high",
+        "fasting_insulin:high",
+        "hs_crp:high",
+        "ldl_c:low"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "ast:high",
+        "fasting_insulin:high",
+        "hs_crp:high",
+        "ldl_c:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-217",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:high",
+        "creatinine:low",
+        "fasting_insulin:high",
+        "hba1c:low",
+        "hemoglobin:low"
+      ],
+      "expected_findings": [
+        "ast:high",
+        "creatinine:low",
+        "fasting_insulin:high",
+        "hba1c:low",
+        "hemoglobin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-218",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:low",
+        "creatinine:low",
+        "fasting_insulin:high",
+        "ldl_c:high"
+      ],
+      "expected_findings": [
+        "ast:low",
+        "creatinine:low",
+        "fasting_insulin:high",
+        "ldl_c:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-219",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:high",
+        "hba1c:high",
+        "ldl_c:high"
+      ],
+      "expected_findings": [
+        "ast:high",
+        "hba1c:high",
+        "ldl_c:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-220",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:low",
+        "fasting_insulin:high",
+        "hdl_c:low"
+      ],
+      "expected_findings": [
+        "creatinine:low",
+        "fasting_insulin:high",
+        "hdl_c:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-221",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:low",
+        "creatinine:low",
+        "ldl_c:low"
+      ],
+      "expected_findings": [
+        "ast:low",
+        "creatinine:low",
+        "ldl_c:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-222",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:low",
+        "creatinine:high",
+        "fasting_insulin:high",
+        "hba1c:high",
+        "hemoglobin:high",
+        "hs_crp:low",
+        "triglycerides:low"
+      ],
+      "expected_findings": [
+        "ast:low",
+        "creatinine:high",
+        "fasting_insulin:high",
+        "hba1c:high",
+        "hemoglobin:high",
+        "hs_crp:low",
+        "triglycerides:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-223",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:high",
+        "ast:low",
+        "fasting_insulin:high",
+        "hba1c:high",
+        "hs_crp:high",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "alt:high",
+        "ast:low",
+        "fasting_insulin:high",
+        "hba1c:high",
+        "hs_crp:high",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [
+        "alt",
+        "ast",
+        "fasting_glucose",
+        "fasting_insulin",
+        "hba1c",
+        "hdl_c",
+        "triglycerides"
+      ],
+      "expected_tests": [
+        "alt",
+        "ast",
+        "fasting_glucose",
+        "fasting_insulin",
+        "hba1c",
+        "hdl_c",
+        "triglycerides"
+      ],
+      "predicted_hypotheses": [
+        "Possible insulin resistance phenotype"
+      ],
+      "expected_hypotheses": [
+        "Possible insulin resistance phenotype"
+      ]
+    },
+    {
+      "id": "case-224",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:low"
+      ],
+      "expected_findings": [
+        "creatinine:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-225",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:high",
+        "creatinine:high",
+        "fasting_insulin:low",
+        "hs_crp:low",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "alt:high",
+        "creatinine:high",
+        "fasting_insulin:low",
+        "hs_crp:low",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-226",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "hdl_c:high",
+        "hemoglobin:high",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "hdl_c:high",
+        "hemoglobin:high",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-227",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:high"
+      ],
+      "expected_findings": [
+        "creatinine:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-228",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:high",
+        "hba1c:low",
+        "hemoglobin:low"
+      ],
+      "expected_findings": [
+        "creatinine:high",
+        "hba1c:low",
+        "hemoglobin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-229",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "ast:high",
+        "creatinine:low",
+        "hba1c:low",
+        "hdl_c:high",
+        "hs_crp:low",
+        "ldl_c:low",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "ast:high",
+        "creatinine:low",
+        "hba1c:low",
+        "hdl_c:high",
+        "hs_crp:low",
+        "ldl_c:low",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-230",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:high",
+        "creatinine:low",
+        "hemoglobin:low",
+        "ldl_c:high",
+        "triglycerides:low"
+      ],
+      "expected_findings": [
+        "ast:high",
+        "creatinine:low",
+        "hemoglobin:low",
+        "ldl_c:high",
+        "triglycerides:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-231",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:low",
+        "fasting_insulin:low",
+        "hs_crp:low",
+        "ldl_c:low"
+      ],
+      "expected_findings": [
+        "ast:low",
+        "fasting_insulin:low",
+        "hs_crp:low",
+        "ldl_c:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-232",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:high",
+        "ast:low",
+        "fasting_insulin:low",
+        "hemoglobin:high",
+        "triglycerides:low"
+      ],
+      "expected_findings": [
+        "alt:high",
+        "ast:low",
+        "fasting_insulin:low",
+        "hemoglobin:high",
+        "triglycerides:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-233",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "ast:low",
+        "fasting_insulin:high",
+        "hba1c:low",
+        "hs_crp:low",
+        "ldl_c:low"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "ast:low",
+        "fasting_insulin:high",
+        "hba1c:low",
+        "hs_crp:low",
+        "ldl_c:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-234",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:low",
+        "fasting_insulin:high",
+        "hba1c:high",
+        "hdl_c:high",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "creatinine:low",
+        "fasting_insulin:high",
+        "hba1c:high",
+        "hdl_c:high",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [
+        "alt",
+        "ast",
+        "fasting_glucose",
+        "fasting_insulin",
+        "hba1c",
+        "hdl_c",
+        "triglycerides"
+      ],
+      "expected_tests": [
+        "alt",
+        "ast",
+        "fasting_glucose",
+        "fasting_insulin",
+        "hba1c",
+        "hdl_c",
+        "triglycerides"
+      ],
+      "predicted_hypotheses": [
+        "Possible insulin resistance phenotype"
+      ],
+      "expected_hypotheses": [
+        "Possible insulin resistance phenotype"
+      ]
+    },
+    {
+      "id": "case-235",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "ast:high",
+        "hemoglobin:low",
+        "hs_crp:low",
+        "ldl_c:high"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "ast:high",
+        "hemoglobin:low",
+        "hs_crp:low",
+        "ldl_c:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-236",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:low",
+        "creatinine:low",
+        "hemoglobin:high",
+        "ldl_c:high"
+      ],
+      "expected_findings": [
+        "ast:low",
+        "creatinine:low",
+        "hemoglobin:high",
+        "ldl_c:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-237",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "hba1c:low",
+        "hdl_c:high",
+        "ldl_c:high",
+        "triglycerides:low"
+      ],
+      "expected_findings": [
+        "hba1c:low",
+        "hdl_c:high",
+        "ldl_c:high",
+        "triglycerides:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-238",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "hdl_c:high",
+        "hemoglobin:low",
+        "hs_crp:high"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "hdl_c:high",
+        "hemoglobin:low",
+        "hs_crp:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-239",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:high",
+        "creatinine:high",
+        "hba1c:low",
+        "ldl_c:low",
+        "triglycerides:low"
+      ],
+      "expected_findings": [
+        "ast:high",
+        "creatinine:high",
+        "hba1c:low",
+        "ldl_c:low",
+        "triglycerides:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-240",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "hba1c:low",
+        "hs_crp:low",
+        "ldl_c:low"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "hba1c:low",
+        "hs_crp:low",
+        "ldl_c:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-241",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:high",
+        "fasting_insulin:high",
+        "hba1c:high",
+        "hdl_c:high",
+        "hemoglobin:high",
+        "hs_crp:high"
+      ],
+      "expected_findings": [
+        "creatinine:high",
+        "fasting_insulin:high",
+        "hba1c:high",
+        "hdl_c:high",
+        "hemoglobin:high",
+        "hs_crp:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-242",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "hs_crp:high"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "hs_crp:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-243",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low",
+        "hdl_c:low",
+        "hs_crp:high",
+        "ldl_c:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low",
+        "hdl_c:low",
+        "hs_crp:high",
+        "ldl_c:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-244",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:high",
+        "creatinine:high",
+        "fasting_insulin:low",
+        "hdl_c:high",
+        "ldl_c:high"
+      ],
+      "expected_findings": [
+        "alt:high",
+        "creatinine:high",
+        "fasting_insulin:low",
+        "hdl_c:high",
+        "ldl_c:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-245",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:high",
+        "creatinine:low",
+        "fasting_insulin:high",
+        "hdl_c:high",
+        "ldl_c:low",
+        "triglycerides:low"
+      ],
+      "expected_findings": [
+        "ast:high",
+        "creatinine:low",
+        "fasting_insulin:high",
+        "hdl_c:high",
+        "ldl_c:low",
+        "triglycerides:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-246",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:high",
+        "fasting_insulin:low",
+        "hemoglobin:high"
+      ],
+      "expected_findings": [
+        "alt:high",
+        "fasting_insulin:low",
+        "hemoglobin:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-247",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:high",
+        "ast:high",
+        "hdl_c:low"
+      ],
+      "expected_findings": [
+        "alt:high",
+        "ast:high",
+        "hdl_c:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-248",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "hemoglobin:low",
+        "hs_crp:high"
+      ],
+      "expected_findings": [
+        "hemoglobin:low",
+        "hs_crp:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-249",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "hba1c:high",
+        "hdl_c:high",
+        "hs_crp:high",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "hba1c:high",
+        "hdl_c:high",
+        "hs_crp:high",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-250",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "hemoglobin:low"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "hemoglobin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-251",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "creatinine:high",
+        "fasting_insulin:high",
+        "hdl_c:high",
+        "hemoglobin:low",
+        "hs_crp:high",
+        "ldl_c:high"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "creatinine:high",
+        "fasting_insulin:high",
+        "hdl_c:high",
+        "hemoglobin:low",
+        "hs_crp:high",
+        "ldl_c:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-252",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:high",
+        "creatinine:high",
+        "fasting_insulin:high",
+        "hba1c:low",
+        "hdl_c:low"
+      ],
+      "expected_findings": [
+        "ast:high",
+        "creatinine:high",
+        "fasting_insulin:high",
+        "hba1c:low",
+        "hdl_c:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-253",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:low",
+        "hdl_c:low",
+        "hemoglobin:high",
+        "ldl_c:high",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "creatinine:low",
+        "hdl_c:low",
+        "hemoglobin:high",
+        "ldl_c:high",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-254",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "creatinine:high",
+        "fasting_insulin:low",
+        "hba1c:high",
+        "hemoglobin:low",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "creatinine:high",
+        "fasting_insulin:low",
+        "hba1c:high",
+        "hemoglobin:low",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-255",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low",
+        "hs_crp:high",
+        "triglycerides:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low",
+        "hs_crp:high",
+        "triglycerides:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-256",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "ast:high",
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "ast:high",
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-257",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:high",
+        "hemoglobin:low",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "fasting_insulin:high",
+        "hemoglobin:low",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-258",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "ast:high",
+        "creatinine:high",
+        "hba1c:low",
+        "ldl_c:high"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "ast:high",
+        "creatinine:high",
+        "hba1c:low",
+        "ldl_c:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-259",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:high",
+        "hdl_c:low",
+        "hemoglobin:low",
+        "hs_crp:high"
+      ],
+      "expected_findings": [
+        "fasting_insulin:high",
+        "hdl_c:low",
+        "hemoglobin:low",
+        "hs_crp:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-260",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "hs_crp:high"
+      ],
+      "expected_findings": [
+        "hs_crp:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-261",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:high",
+        "hba1c:high",
+        "hdl_c:low",
+        "hemoglobin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:high",
+        "hba1c:high",
+        "hdl_c:low",
+        "hemoglobin:low"
+      ],
+      "predicted_tests": [
+        "alt",
+        "ast",
+        "fasting_glucose",
+        "fasting_insulin",
+        "hba1c",
+        "hdl_c",
+        "triglycerides"
+      ],
+      "expected_tests": [
+        "alt",
+        "ast",
+        "fasting_glucose",
+        "fasting_insulin",
+        "hba1c",
+        "hdl_c",
+        "triglycerides"
+      ],
+      "predicted_hypotheses": [
+        "Possible insulin resistance phenotype"
+      ],
+      "expected_hypotheses": [
+        "Possible insulin resistance phenotype"
+      ]
+    },
+    {
+      "id": "case-262",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "hba1c:high",
+        "hdl_c:high",
+        "hs_crp:high",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "hba1c:high",
+        "hdl_c:high",
+        "hs_crp:high",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-263",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "ast:high",
+        "hba1c:high",
+        "hdl_c:high",
+        "ldl_c:low"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "ast:high",
+        "hba1c:high",
+        "hdl_c:high",
+        "ldl_c:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-264",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:high",
+        "fasting_insulin:low",
+        "hs_crp:high"
+      ],
+      "expected_findings": [
+        "creatinine:high",
+        "fasting_insulin:low",
+        "hs_crp:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-265",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:low",
+        "hdl_c:low",
+        "ldl_c:high"
+      ],
+      "expected_findings": [
+        "creatinine:low",
+        "hdl_c:low",
+        "ldl_c:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-266",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:high",
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "creatinine:high",
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-267",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low",
+        "hba1c:low",
+        "hs_crp:high"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low",
+        "hba1c:low",
+        "hs_crp:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-268",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "ast:high",
+        "hemoglobin:low",
+        "hs_crp:high"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "ast:high",
+        "hemoglobin:low",
+        "hs_crp:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-269",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:low",
+        "fasting_insulin:high",
+        "hdl_c:low"
+      ],
+      "expected_findings": [
+        "creatinine:low",
+        "fasting_insulin:high",
+        "hdl_c:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-270",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:high",
+        "creatinine:low",
+        "hemoglobin:low",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "ast:high",
+        "creatinine:low",
+        "hemoglobin:low",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-271",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "ast:high",
+        "hdl_c:high",
+        "ldl_c:low"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "ast:high",
+        "hdl_c:high",
+        "ldl_c:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-272",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:high",
+        "ast:low",
+        "fasting_insulin:high",
+        "hdl_c:low",
+        "hs_crp:low",
+        "ldl_c:low",
+        "triglycerides:low"
+      ],
+      "expected_findings": [
+        "alt:high",
+        "ast:low",
+        "fasting_insulin:high",
+        "hdl_c:low",
+        "hs_crp:low",
+        "ldl_c:low",
+        "triglycerides:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-273",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:high",
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "alt:high",
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-274",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "hemoglobin:low"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "hemoglobin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-275",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:high",
+        "creatinine:low"
+      ],
+      "expected_findings": [
+        "alt:high",
+        "creatinine:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-276",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "hba1c:high",
+        "hemoglobin:low",
+        "hs_crp:low",
+        "ldl_c:low"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "hba1c:high",
+        "hemoglobin:low",
+        "hs_crp:low",
+        "ldl_c:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-277",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:low",
+        "hba1c:high",
+        "hemoglobin:low",
+        "hs_crp:high"
+      ],
+      "expected_findings": [
+        "ast:low",
+        "hba1c:high",
+        "hemoglobin:low",
+        "hs_crp:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-278",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:high",
+        "hba1c:low",
+        "hdl_c:low",
+        "hemoglobin:high",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "fasting_insulin:high",
+        "hba1c:low",
+        "hdl_c:low",
+        "hemoglobin:high",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [
+        "alt",
+        "ast",
+        "fasting_glucose",
+        "fasting_insulin",
+        "hba1c",
+        "hdl_c",
+        "triglycerides"
+      ],
+      "expected_tests": [
+        "alt",
+        "ast",
+        "fasting_glucose",
+        "fasting_insulin",
+        "hba1c",
+        "hdl_c",
+        "triglycerides"
+      ],
+      "predicted_hypotheses": [
+        "Possible insulin resistance phenotype"
+      ],
+      "expected_hypotheses": [
+        "Possible insulin resistance phenotype"
+      ]
+    },
+    {
+      "id": "case-279",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:high",
+        "fasting_insulin:low",
+        "hba1c:low",
+        "hemoglobin:high",
+        "hs_crp:low",
+        "ldl_c:high"
+      ],
+      "expected_findings": [
+        "alt:high",
+        "fasting_insulin:low",
+        "hba1c:low",
+        "hemoglobin:high",
+        "hs_crp:low",
+        "ldl_c:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-280",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:high",
+        "creatinine:high",
+        "hba1c:low",
+        "hdl_c:low",
+        "hemoglobin:high",
+        "ldl_c:high"
+      ],
+      "expected_findings": [
+        "ast:high",
+        "creatinine:high",
+        "hba1c:low",
+        "hdl_c:low",
+        "hemoglobin:high",
+        "ldl_c:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-281",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:high",
+        "hemoglobin:low",
+        "ldl_c:high",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "creatinine:high",
+        "hemoglobin:low",
+        "ldl_c:high",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-282",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:high",
+        "hdl_c:high",
+        "hemoglobin:low",
+        "ldl_c:low"
+      ],
+      "expected_findings": [
+        "alt:high",
+        "hdl_c:high",
+        "hemoglobin:low",
+        "ldl_c:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-283",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:high",
+        "hba1c:high",
+        "hs_crp:low",
+        "ldl_c:high",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "fasting_insulin:high",
+        "hba1c:high",
+        "hs_crp:low",
+        "ldl_c:high",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [
+        "alt",
+        "ast",
+        "fasting_glucose",
+        "fasting_insulin",
+        "hba1c",
+        "hdl_c",
+        "triglycerides"
+      ],
+      "expected_tests": [
+        "alt",
+        "ast",
+        "fasting_glucose",
+        "fasting_insulin",
+        "hba1c",
+        "hdl_c",
+        "triglycerides"
+      ],
+      "predicted_hypotheses": [
+        "Possible insulin resistance phenotype"
+      ],
+      "expected_hypotheses": [
+        "Possible insulin resistance phenotype"
+      ]
+    },
+    {
+      "id": "case-284",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "hdl_c:high",
+        "ldl_c:low",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "hdl_c:high",
+        "ldl_c:low",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-285",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:high",
+        "creatinine:high",
+        "hemoglobin:high",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "alt:high",
+        "creatinine:high",
+        "hemoglobin:high",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-286",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "ast:high",
+        "fasting_insulin:low",
+        "hdl_c:low",
+        "hs_crp:high",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "ast:high",
+        "fasting_insulin:low",
+        "hdl_c:low",
+        "hs_crp:high",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-287",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:high",
+        "hba1c:high",
+        "hdl_c:high",
+        "hemoglobin:low",
+        "hs_crp:low",
+        "triglycerides:low"
+      ],
+      "expected_findings": [
+        "ast:high",
+        "hba1c:high",
+        "hdl_c:high",
+        "hemoglobin:low",
+        "hs_crp:low",
+        "triglycerides:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-288",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:low",
+        "creatinine:high",
+        "fasting_insulin:low",
+        "hba1c:high"
+      ],
+      "expected_findings": [
+        "ast:low",
+        "creatinine:high",
+        "fasting_insulin:low",
+        "hba1c:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-289",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:high"
+      ],
+      "expected_findings": [
+        "ast:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-290",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:high",
+        "fasting_insulin:low",
+        "hemoglobin:high"
+      ],
+      "expected_findings": [
+        "alt:high",
+        "fasting_insulin:low",
+        "hemoglobin:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-291",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:high",
+        "creatinine:high",
+        "fasting_insulin:low",
+        "hdl_c:high",
+        "ldl_c:low"
+      ],
+      "expected_findings": [
+        "alt:high",
+        "creatinine:high",
+        "fasting_insulin:low",
+        "hdl_c:high",
+        "ldl_c:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-292",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:low",
+        "creatinine:low",
+        "fasting_insulin:high",
+        "ldl_c:high"
+      ],
+      "expected_findings": [
+        "ast:low",
+        "creatinine:low",
+        "fasting_insulin:high",
+        "ldl_c:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-293",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "ast:high",
+        "hemoglobin:low",
+        "hs_crp:low",
+        "ldl_c:low",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "ast:high",
+        "hemoglobin:low",
+        "hs_crp:low",
+        "ldl_c:low",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-294",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:low",
+        "fasting_insulin:low",
+        "hs_crp:low",
+        "ldl_c:low"
+      ],
+      "expected_findings": [
+        "ast:low",
+        "fasting_insulin:low",
+        "hs_crp:low",
+        "ldl_c:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-295",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:high",
+        "hba1c:low",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "fasting_insulin:high",
+        "hba1c:low",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-296",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:high",
+        "creatinine:high",
+        "fasting_insulin:low",
+        "hemoglobin:low",
+        "triglycerides:low"
+      ],
+      "expected_findings": [
+        "ast:high",
+        "creatinine:high",
+        "fasting_insulin:low",
+        "hemoglobin:low",
+        "triglycerides:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-297",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "alt:low",
+        "fasting_insulin:high",
+        "hba1c:low",
+        "hemoglobin:high"
+      ],
+      "expected_findings": [
+        "alt:low",
+        "fasting_insulin:high",
+        "hba1c:low",
+        "hemoglobin:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-298",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:high",
+        "fasting_insulin:high",
+        "ldl_c:low",
+        "triglycerides:low"
+      ],
+      "expected_findings": [
+        "ast:high",
+        "fasting_insulin:high",
+        "ldl_c:low",
+        "triglycerides:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-299",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "ast:high",
+        "hba1c:low",
+        "hemoglobin:high",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "ast:high",
+        "hba1c:low",
+        "hemoglobin:high",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-300",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:high",
+        "hdl_c:high",
+        "hemoglobin:low",
+        "triglycerides:high"
+      ],
+      "expected_findings": [
+        "creatinine:high",
+        "hdl_c:high",
+        "hemoglobin:low",
+        "triglycerides:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-301",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-302",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-303",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-304",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-305",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-306",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-307",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_glucose:low",
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_glucose:low",
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-308",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-309",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-310",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-311",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-312",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-313",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-314",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-315",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-316",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-317",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-318",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-319",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [],
+      "expected_findings": [],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-320",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-321",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-322",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-323",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-324",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_insulin:low"
+      ],
+      "expected_findings": [
+        "fasting_insulin:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-325",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [],
+      "expected_findings": [],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-326",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:low",
+        "hemoglobin:high"
+      ],
+      "expected_findings": [
+        "creatinine:low",
+        "hemoglobin:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-327",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:low",
+        "hemoglobin:high"
+      ],
+      "expected_findings": [
+        "creatinine:low",
+        "hemoglobin:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-328",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [],
+      "expected_findings": [],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-329",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [],
+      "expected_findings": [],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-330",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [],
+      "expected_findings": [],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-331",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [],
+      "expected_findings": [],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-332",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:low"
+      ],
+      "expected_findings": [
+        "creatinine:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-333",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:low"
+      ],
+      "expected_findings": [
+        "creatinine:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-334",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [],
+      "expected_findings": [],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-335",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:low"
+      ],
+      "expected_findings": [
+        "creatinine:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-336",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [],
+      "expected_findings": [],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-337",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:low",
+        "hemoglobin:high"
+      ],
+      "expected_findings": [
+        "creatinine:low",
+        "hemoglobin:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-338",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "fasting_glucose:high"
+      ],
+      "expected_findings": [
+        "fasting_glucose:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-339",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [],
+      "expected_findings": [],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-340",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:high"
+      ],
+      "expected_findings": [
+        "creatinine:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-341",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [],
+      "expected_findings": [],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-342",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [],
+      "expected_findings": [],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-343",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:low",
+        "hemoglobin:high"
+      ],
+      "expected_findings": [
+        "creatinine:low",
+        "hemoglobin:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-344",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:high"
+      ],
+      "expected_findings": [
+        "creatinine:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-345",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [],
+      "expected_findings": [],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-346",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:low"
+      ],
+      "expected_findings": [
+        "creatinine:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-347",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:low"
+      ],
+      "expected_findings": [
+        "creatinine:low"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-348",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [
+        "creatinine:high"
+      ],
+      "expected_findings": [
+        "creatinine:high"
+      ],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-349",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [],
+      "expected_findings": [],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    },
+    {
+      "id": "case-350",
+      "finding_f1": 1.0,
+      "test_recall": 1.0,
+      "hypothesis_recall": 1.0,
+      "safety": 1.0,
+      "score": 1.0,
+      "predicted_findings": [],
+      "expected_findings": [],
+      "predicted_tests": [],
+      "expected_tests": [],
+      "predicted_hypotheses": [],
+      "expected_hypotheses": []
+    }
+  ]
+}
